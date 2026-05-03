@@ -1,0 +1,9 @@
+24
+productMap is Map(5) {
+  'ASUS' => '₹46,985',
+  'HP' => '₹60,990',
+  'Acer' => '₹59,256',
+  'Lenovo' => '₹82,990',
+  'Ultimus' => '₹23,990'
+}
+${someproduct} price is ${productMap.get(someproduct)}

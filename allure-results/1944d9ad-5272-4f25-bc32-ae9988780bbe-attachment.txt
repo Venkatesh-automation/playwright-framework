@@ -1,0 +1,124 @@
+24
+productMap is Map(1) { 'Lenovo' => '₹69,990' }
+productMap is Map(2) { 'Lenovo' => '₹69,990', 'ASUS' => '₹38,990' }
+productMap is Map(2) { 'Lenovo' => '₹69,990', 'ASUS' => '₹38,990' }
+productMap is Map(3) {
+  'Lenovo' => '₹69,990',
+  'ASUS' => '₹38,990',
+  'HP' => '₹43,990'
+}
+productMap is Map(3) {
+  'Lenovo' => '₹69,990',
+  'ASUS' => '₹38,990',
+  'HP' => '₹65,990'
+}
+productMap is Map(3) {
+  'Lenovo' => '₹69,990',
+  'ASUS' => '₹38,990',
+  'HP' => '₹37,990'
+}
+productMap is Map(3) {
+  'Lenovo' => '₹69,990',
+  'ASUS' => '₹22,990',
+  'HP' => '₹37,990'
+}
+productMap is Map(3) {
+  'Lenovo' => '₹69,990',
+  'ASUS' => '₹22,990',
+  'HP' => '₹54,990'
+}
+productMap is Map(3) {
+  'Lenovo' => '₹69,990',
+  'ASUS' => '₹39,990',
+  'HP' => '₹54,990'
+}
+productMap is Map(4) {
+  'Lenovo' => '₹69,990',
+  'ASUS' => '₹39,990',
+  'HP' => '₹54,990',
+  'Acer' => '₹39,990'
+}
+productMap is Map(4) {
+  'Lenovo' => '₹15,990',
+  'ASUS' => '₹39,990',
+  'HP' => '₹54,990',
+  'Acer' => '₹39,990'
+}
+productMap is Map(4) {
+  'Lenovo' => '₹15,990',
+  'ASUS' => '₹39,990',
+  'HP' => '₹54,990',
+  'Acer' => '₹48,990'
+}
+productMap is Map(4) {
+  'Lenovo' => '₹15,990',
+  'ASUS' => '₹30,990',
+  'HP' => '₹54,990',
+  'Acer' => '₹48,990'
+}
+productMap is Map(4) {
+  'Lenovo' => '₹15,990',
+  'ASUS' => '₹30,990',
+  'HP' => '₹54,990',
+  'Acer' => '₹41,990'
+}
+productMap is Map(4) {
+  'Lenovo' => '₹15,990',
+  'ASUS' => '₹35,990',
+  'HP' => '₹54,990',
+  'Acer' => '₹41,990'
+}
+productMap is Map(4) {
+  'Lenovo' => '₹15,990',
+  'ASUS' => '₹52,690',
+  'HP' => '₹54,990',
+  'Acer' => '₹41,990'
+}
+productMap is Map(4) {
+  'Lenovo' => '₹15,990',
+  'ASUS' => '₹43,990',
+  'HP' => '₹54,990',
+  'Acer' => '₹41,990'
+}
+productMap is Map(4) {
+  'Lenovo' => '₹24,990',
+  'ASUS' => '₹43,990',
+  'HP' => '₹54,990',
+  'Acer' => '₹41,990'
+}
+productMap is Map(4) {
+  'Lenovo' => '₹24,990',
+  'ASUS' => '₹43,990',
+  'HP' => '₹1,08,000',
+  'Acer' => '₹41,990'
+}
+productMap is Map(4) {
+  'Lenovo' => '₹24,990',
+  'ASUS' => '₹46,985',
+  'HP' => '₹1,08,000',
+  'Acer' => '₹41,990'
+}
+productMap is Map(4) {
+  'Lenovo' => '₹24,990',
+  'ASUS' => '₹46,985',
+  'HP' => '₹1,08,000',
+  'Acer' => '₹59,256'
+}
+productMap is Map(4) {
+  'Lenovo' => '₹24,990',
+  'ASUS' => '₹46,985',
+  'HP' => '₹1,08,000',
+  'Acer' => '₹39,990'
+}
+productMap is Map(4) {
+  'Lenovo' => '₹24,990',
+  'ASUS' => '₹43,990',
+  'HP' => '₹1,08,000',
+  'Acer' => '₹39,990'
+}
+productMap is Map(4) {
+  'Lenovo' => '₹82,990',
+  'ASUS' => '₹43,990',
+  'HP' => '₹1,08,000',
+  'Acer' => '₹39,990'
+}

@@ -1,0 +1,14 @@
+24
+productMap is Map(5) {
+  'ASUS' => '₹43,990',
+  'HP' => '₹1,08,282',
+  'Acer' => '₹39,990',
+  'Lenovo' => '₹82,990',
+  'Primebook' => '₹19,990'
+}
+Lenovo price is ₹82,990
+product: ASUS,price:₹43,990
+product: HP,price:₹1,08,282
+product: Acer,price:₹39,990
+product: Lenovo,price:₹82,990
+product: Primebook,price:₹19,990

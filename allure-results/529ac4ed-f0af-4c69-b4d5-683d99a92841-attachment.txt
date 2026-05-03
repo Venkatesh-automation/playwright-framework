@@ -1,0 +1,12 @@
+24
+productMap is Map(4) {
+  'Acer' => '₹41,990',
+  'ASUS' => '₹46,985',
+  'HP' => '₹60,990',
+  'Lenovo' => '₹82,990'
+}
+Lenovo price is ₹82,990
+product: Acer, price:₹41,990
+product: ASUS, price:₹46,985
+product: HP, price:₹60,990
+product: Lenovo, price:₹82,990

@@ -1,0 +1,1375 @@
+# Page snapshot
+
+```yaml
+- generic [ref=e3]:
+  - generic [ref=e7]:
+    - generic [ref=e9]:
+      - link "Flipkart" [ref=e10] [cursor=pointer]:
+        - /url: /
+        - img "Flipkart" [ref=e11]
+      - link "Explore Plus" [ref=e12] [cursor=pointer]:
+        - /url: /plus
+        - text: Explore Plus
+        - img [ref=e13]
+    - generic [ref=e16]:
+      - textbox "Search for products, brands and more" [ref=e18]: laptop
+      - button [ref=e19] [cursor=pointer]:
+        - img [ref=e20]
+    - link "Login" [ref=e28] [cursor=pointer]:
+      - /url: /account/login?ret=/search%3Fq%3Dlaptop%26otracker%3Dsearch%26otracker1%3Dsearch%26marketplace%3DFLIPKART%26as-show%3Doff%26as%3Doff
+    - link "Become a Seller" [ref=e30] [cursor=pointer]:
+      - /url: https://seller.flipkart.com/sell-online/?utm_source=fkwebsite&utm_medium=websitedirect
+      - generic [ref=e31]: Become a Seller
+    - generic [ref=e33] [cursor=pointer]:
+      - generic [ref=e36]: More
+      - img [ref=e37]
+    - link "Cart" [ref=e42] [cursor=pointer]:
+      - /url: /viewcart?exploreMode=true&preference=FLIPKART
+      - img [ref=e43]
+      - generic [ref=e45]: Cart
+  - generic [ref=e49]:
+    - generic [ref=e50]:
+      - generic [ref=e52]:
+        - generic [ref=e54]:
+          - generic [ref=e57]: Filters
+          - generic [ref=e59]:
+            - generic [ref=e60]: CATEGORIES
+            - generic [ref=e62]:
+              - img [ref=e64] [cursor=pointer]
+              - link "Computers" [ref=e66] [cursor=pointer]:
+                - /url: /computers/pr?sid=6bo&q=laptop&otracker=categorytree
+            - generic [ref=e68]:
+              - img [ref=e70] [cursor=pointer]
+              - link "Laptops" [ref=e72] [cursor=pointer]:
+                - /url: /laptops/pr?sid=6bo,b5g&q=laptop&otracker=categorytree
+          - generic [ref=e74] [cursor=pointer]:
+            - generic [ref=e75]: Brand
+            - img [ref=e76]
+          - generic [ref=e78]:
+            - generic [ref=e79] [cursor=pointer]:
+              - generic [ref=e80]: Processor
+              - img [ref=e81]
+            - generic [ref=e83]:
+              - generic [ref=e84]:
+                - generic [ref=e85]:
+                  - img [ref=e86]
+                  - textbox "Search Processor" [ref=e90]
+                - generic "Core i5" [ref=e91] [cursor=pointer]:
+                  - generic [ref=e95]: Core i5
+                - generic "Core i3" [ref=e96] [cursor=pointer]:
+                  - generic [ref=e100]: Core i3
+                - generic "Core i7" [ref=e101] [cursor=pointer]:
+                  - generic [ref=e105]: Core i7
+                - generic "Ryzen 7 Quad Core" [ref=e106] [cursor=pointer]:
+                  - generic [ref=e110]: Ryzen 7 Quad Core
+                - generic "Ryzen 5 Quad Core" [ref=e111] [cursor=pointer]:
+                  - generic [ref=e115]: Ryzen 5 Quad Core
+                - generic "Core i9" [ref=e116] [cursor=pointer]:
+                  - generic [ref=e120]: Core i9
+              - generic [ref=e121] [cursor=pointer]: 62 MORE
+          - generic [ref=e123] [cursor=pointer]:
+            - generic [ref=e124]: RAM Capacity
+            - img [ref=e125]
+          - generic [ref=e128] [cursor=pointer]:
+            - generic [ref=e129]: Type
+            - img [ref=e130]
+          - generic [ref=e133] [cursor=pointer]:
+            - generic [ref=e134]: Processor Generation
+            - img [ref=e135]
+          - generic [ref=e138] [cursor=pointer]:
+            - generic [ref=e139]: SSD Capacity
+            - img [ref=e140]
+          - generic [ref=e143] [cursor=pointer]:
+            - generic [ref=e144]: Screen Size
+            - img [ref=e145]
+          - generic [ref=e148] [cursor=pointer]:
+            - generic [ref=e149]: Processor Brand
+            - img [ref=e150]
+          - generic [ref=e153] [cursor=pointer]:
+            - generic [ref=e154]: Graphic Processor Name
+            - img [ref=e155]
+          - generic [ref=e158] [cursor=pointer]:
+            - generic [ref=e159]: Operating System
+            - img [ref=e160]
+          - generic [ref=e162]:
+            - generic [ref=e164]: Price
+            - generic [ref=e175]:
+              - generic [ref=e176]: .
+              - generic [ref=e177]: .
+              - generic [ref=e178]: .
+              - generic [ref=e179]: .
+              - generic [ref=e180]: .
+              - generic [ref=e181]: .
+              - generic: .
+            - generic [ref=e182]:
+              - combobox [ref=e184]:
+                - option "Min" [selected]
+                - option "₹20000"
+                - option "₹40000"
+                - option "₹50000"
+                - option "₹60000"
+                - option "₹75000"
+              - generic [ref=e185]: to
+              - combobox [ref=e187]:
+                - option "₹20000"
+                - option "₹40000"
+                - option "₹50000"
+                - option "₹60000"
+                - option "₹75000"
+                - option "₹75000+" [selected]
+          - generic [ref=e189] [cursor=pointer]:
+            - generic [ref=e190]: Features
+            - img [ref=e191]
+          - generic [ref=e194] [cursor=pointer]:
+            - generic [ref=e195]: Usage
+            - img [ref=e196]
+          - generic [ref=e199] [cursor=pointer]:
+            - generic [ref=e200]: Storage Type
+            - img [ref=e201]
+          - generic [ref=e204] [cursor=pointer]:
+            - generic [ref=e205]: RAM Capacity
+            - img [ref=e206]
+          - generic [ref=e209] [cursor=pointer]:
+            - generic [ref=e210]: Weight
+            - img [ref=e211]
+          - generic [ref=e214] [cursor=pointer]:
+            - generic [ref=e215]: Dedicated Graphics Memory
+            - img [ref=e216]
+          - generic [ref=e219] [cursor=pointer]:
+            - generic [ref=e220]: Usage
+            - img [ref=e221]
+          - generic [ref=e223]:
+            - generic [ref=e224] [cursor=pointer]:
+              - generic [ref=e225]: Customer Ratings
+              - img [ref=e226]
+            - generic [ref=e229]:
+              - generic "4★ & above" [ref=e230] [cursor=pointer]:
+                - generic [ref=e234]: 4★ & above
+              - generic "3★ & above" [ref=e235] [cursor=pointer]:
+                - generic [ref=e239]: 3★ & above
+              - generic "2★ & above" [ref=e240] [cursor=pointer]:
+                - generic [ref=e244]: 2★ & above
+              - generic "1★ & above" [ref=e245] [cursor=pointer]:
+                - generic [ref=e249]: 1★ & above
+          - generic [ref=e251] [cursor=pointer]:
+            - generic [ref=e252]: Ram Type
+            - img [ref=e253]
+          - generic [ref=e256] [cursor=pointer]:
+            - generic [ref=e257]: Discount
+            - img [ref=e258]
+          - generic [ref=e261] [cursor=pointer]:
+            - generic [ref=e262]: Touch Screen
+            - img [ref=e263]
+          - generic [ref=e265]:
+            - img [ref=e270] [cursor=pointer]
+            - generic [ref=e272] [cursor=pointer]: "?"
+          - generic [ref=e274] [cursor=pointer]:
+            - generic [ref=e275]: Graphics Memory Type
+            - img [ref=e276]
+          - generic [ref=e278]:
+            - generic [ref=e279] [cursor=pointer]:
+              - generic [ref=e280]: Offers
+              - img [ref=e281]
+            - generic [ref=e284]:
+              - generic "No Cost EMI" [ref=e285] [cursor=pointer]:
+                - generic [ref=e289]: No Cost EMI
+              - generic "Special Price" [ref=e290] [cursor=pointer]:
+                - generic [ref=e294]: Special Price
+          - generic [ref=e296] [cursor=pointer]:
+            - generic [ref=e297]: Hard Disk Capacity
+            - img [ref=e298]
+          - generic [ref=e301] [cursor=pointer]:
+            - generic [ref=e302]: New Arrivals
+            - img [ref=e303]
+          - generic [ref=e306] [cursor=pointer]:
+            - generic [ref=e307]: Availability
+            - img [ref=e308]
+          - generic [ref=e311] [cursor=pointer]:
+            - generic [ref=e312]: GST Invoice Available
+            - img [ref=e313]
+        - link "Need help? Help me decide Buying Guide" [ref=e316] [cursor=pointer]:
+          - /url: /buying-guide/laptops?sid=6bo,b5g&otracker=bg_from_browse_lhs
+          - generic [ref=e317]: Need help?
+          - generic [ref=e318]:
+            - text: Help me decide
+            - img [ref=e319]
+          - img "Buying Guide" [ref=e321]
+      - generic [ref=e322]:
+        - generic [ref=e325]:
+          - generic [ref=e326]:
+            - generic [ref=e327]:
+              - link "Home" [ref=e328] [cursor=pointer]:
+                - /url: /
+              - img [ref=e329]
+            - generic [ref=e331]:
+              - link "Computers" [ref=e332] [cursor=pointer]:
+                - /url: /computers/pr?sid=6bo&marketplace=FLIPKART
+              - img [ref=e333]
+            - link "Laptops" [ref=e336] [cursor=pointer]:
+              - /url: /laptops/pr?sid=6bo,b5g&marketplace=FLIPKART
+          - generic [ref=e337]: Showing 1 – 24 of 2,195 results for "laptop"
+          - generic [ref=e338]:
+            - generic [ref=e339]: Sort By
+            - generic [ref=e340]: Relevance
+            - generic [ref=e341] [cursor=pointer]: Popularity
+            - generic [ref=e342] [cursor=pointer]: Price -- Low to High
+            - generic [ref=e343] [cursor=pointer]: Price -- High to Low
+            - generic [ref=e344] [cursor=pointer]: Newest First
+        - link "Lenovo �IdeaPad Slim 5 WUXGA OLED Full Metal Body Intel Core i5 13th Gen 13420H - (16 GB/512 GB SSD/Wi... Add to Compare Lenovo �IdeaPad Slim 5 WUXGA OLED Full Metal Body Intel Core i5 13th Gen 13420H - (16 GB/512 GB SSD/Wi... 4.4 97 Ratings & 14 Reviews • Intel Core i5 Processor (13th Gen) • 16 GB DDR5 RAM • Windows 11 Home Operating System • 512 GB SSD • 35.56 cm (14 Inch) Display • Office Home 2024 • 1 Year Onsite Warranty ₹69,990 ₹85,390 18% off Upto ₹46,050 Off on Exchange Bank Offer" [ref=e349] [cursor=pointer]:
+          - /url: /lenovo-ideapad-slim-5-wuxga-oled-full-metal-body-intel-core-i5-13th-gen-13420h-16-gb-512-gb-ssd-windows-11-home-ideapad-14irh10-thin-light-laptop/p/itm0b17c3ba291b5?pid=COMHC5GNMHRMZKHM&lid=LSTCOMHC5GNMHRMZKHMK3BMPK&marketplace=FLIPKART&q=laptop&store=6bo%2Fb5g&srno=s_1_1&otracker=search&otracker1=search&fm=organic&iid=en_K3t-zZSo4SxLAWwSxYVVrFSIVl971e6QIxBh_iMcYXWKcwDKyWn10EBO061T9e8QerGpEn_UjaVFkXA4ejtgJPUFjCTyOHoHZs-Z5_PS_w0%3D&ppt=None&ppn=None&ssid=no6417wssg0000001776079054409&qH=312f91285e048e09&ov_redirect=true
+          - generic [ref=e350]:
+            - img "Lenovo �IdeaPad Slim 5 WUXGA OLED Full Metal Body Intel Core i5 13th Gen 13420H - (16 GB/512 GB SSD/Wi..." [ref=e354]
+            - generic [ref=e360]: Add to Compare
+            - img [ref=e363]
+          - generic [ref=e365]:
+            - generic [ref=e366]:
+              - img [ref=e368]
+              - generic [ref=e371]: Lenovo �IdeaPad Slim 5 WUXGA OLED Full Metal Body Intel Core i5 13th Gen 13420H - (16 GB/512 GB SSD/Wi...
+              - generic [ref=e372]:
+                - generic [ref=e374]:
+                  - text: "4.4"
+                  - img [ref=e375]
+                - generic [ref=e377]: 97 Ratings & 14 Reviews
+              - list [ref=e379]:
+                - listitem [ref=e380]: • Intel Core i5 Processor (13th Gen)
+                - listitem [ref=e381]: • 16 GB DDR5 RAM
+                - listitem [ref=e382]: • Windows 11 Home Operating System
+                - listitem [ref=e383]: • 512 GB SSD
+                - listitem [ref=e384]: • 35.56 cm (14 Inch) Display
+                - listitem [ref=e385]: • Office Home 2024
+                - listitem [ref=e386]: • 1 Year Onsite Warranty
+            - generic [ref=e387]:
+              - generic [ref=e389]:
+                - generic [ref=e390]: ₹69,990
+                - generic [ref=e391]: ₹85,390
+                - generic [ref=e392]: 18% off
+              - img [ref=e394]
+              - generic [ref=e396]:
+                - generic [ref=e397]: Upto
+                - generic [ref=e398]: ₹46,050
+                - generic [ref=e399]: Off on Exchange
+              - generic [ref=e402]: Bank Offer
+        - link "ASUS Vivobook Go 15 (2025) with Office 2024 + M365 Basic*, AMD Ryzen 5 Quad Core 7520U - (8 GB/512 GB ... Add to Compare ASUS Vivobook Go 15 (2025) with Office 2024 + M365 Basic*, AMD Ryzen 5 Quad Core 7520U - (8 GB/512 GB ... 4.4 50 Ratings & 6 Reviews • AMD Ryzen 5 Quad Core Processor • 8 GB LPDDR5 RAM • Windows 11 Home Operating System • 512 GB SSD • 39.62 cm (15.6 Inch) Display • Microsoft Office Home 2024 (Lifetime Validity ) + Microsoft 365 Basic*(1-Year Validity), McAfee 1 year • 1 Year Onsite Warranty ₹38,990 ₹48,990 20% off Upto ₹31,100 Off on Exchange Bank Offer" [ref=e407] [cursor=pointer]:
+          - /url: /asus-vivobook-go-15-2025-office-2024-m365-basic-amd-ryzen-5-quad-core-7520u-8-gb-512-gb-ssd-windows-11-home-e1504fa-bq2523ws-thin-light-laptop/p/itm313aa4209e563?pid=COMHCQ5EGANGZ3NN&lid=LSTCOMHCQ5EGANGZ3NNE2UYYT&marketplace=FLIPKART&q=laptop&store=6bo%2Fb5g&srno=s_1_2&otracker=search&otracker1=search&fm=organic&iid=7820584a-3903-44d2-894e-05e39669d189.COMHCQ5EGANGZ3NN.SEARCH&ppt=None&ppn=None&ssid=no6417wssg0000001776079054409&qH=312f91285e048e09&ov_redirect=true
+          - generic [ref=e408]:
+            - img "ASUS Vivobook Go 15 (2025) with Office 2024 + M365 Basic*, AMD Ryzen 5 Quad Core 7520U - (8 GB/512 GB ..." [ref=e412]
+            - generic [ref=e418]: Add to Compare
+            - img [ref=e421]
+          - generic [ref=e423]:
+            - generic [ref=e424]:
+              - generic [ref=e425]: ASUS Vivobook Go 15 (2025) with Office 2024 + M365 Basic*, AMD Ryzen 5 Quad Core 7520U - (8 GB/512 GB ...
+              - generic [ref=e426]:
+                - generic [ref=e428]:
+                  - text: "4.4"
+                  - img [ref=e429]
+                - generic [ref=e431]: 50 Ratings & 6 Reviews
+              - list [ref=e433]:
+                - listitem [ref=e434]: • AMD Ryzen 5 Quad Core Processor
+                - listitem [ref=e435]: • 8 GB LPDDR5 RAM
+                - listitem [ref=e436]: • Windows 11 Home Operating System
+                - listitem [ref=e437]: • 512 GB SSD
+                - listitem [ref=e438]: • 39.62 cm (15.6 Inch) Display
+                - listitem [ref=e439]: • Microsoft Office Home 2024 (Lifetime Validity ) + Microsoft 365 Basic*(1-Year Validity), McAfee 1 year
+                - listitem [ref=e440]: • 1 Year Onsite Warranty
+            - generic [ref=e441]:
+              - generic [ref=e443]:
+                - generic [ref=e444]: ₹38,990
+                - generic [ref=e445]: ₹48,990
+                - generic [ref=e446]: 20% off
+              - img [ref=e448]
+              - generic [ref=e450]:
+                - generic [ref=e451]: Upto
+                - generic [ref=e452]: ₹31,100
+                - generic [ref=e453]: Off on Exchange
+              - generic [ref=e456]: Bank Offer
+        - link "ASUS Vivobook Go 15 AMD Ryzen 5 Quad Core 7520U - (8 GB/512 GB SSD/Windows 11 Home) E1504FA-NJ132WS | ... Add to Compare ASUS Vivobook Go 15 AMD Ryzen 5 Quad Core 7520U - (8 GB/512 GB SSD/Windows 11 Home) E1504FA-NJ132WS | ... 4.3 1,625 Ratings & 83 Reviews • AMD Ryzen 5 Quad Core Processor • 8 GB LPDDR5 RAM • Windows 11 Home Operating System • 512 GB SSD • 39.62 cm (15.6 Inch) Display • Microsoft Office Home 2024 + Microsoft 365 Basic • 1 Year Onsite Warranty ₹38,990 ₹50,990 23% off Only 3 left Upto ₹31,100 Off on Exchange" [ref=e461] [cursor=pointer]:
+          - /url: /asus-vivobook-go-15-amd-ryzen-5-quad-core-7520u-8-gb-512-gb-ssd-windows-11-home-e1504fa-nj132ws-e1504fa-nj521ws-thin-light-laptop/p/itm657eb80ea799a?pid=COMH9499JNGDGTZ5&lid=LSTCOMH9499JNGDGTZ5WJGUDN&marketplace=FLIPKART&q=laptop&store=6bo%2Fb5g&srno=s_1_3&otracker=search&otracker1=search&fm=organic&iid=7820584a-3903-44d2-894e-05e39669d189.COMH9499JNGDGTZ5.SEARCH&ppt=None&ppn=None&ssid=no6417wssg0000001776079054409&qH=312f91285e048e09&ov_redirect=true
+          - generic [ref=e462]:
+            - img "ASUS Vivobook Go 15 AMD Ryzen 5 Quad Core 7520U - (8 GB/512 GB SSD/Windows 11 Home) E1504FA-NJ132WS | ..." [ref=e466]
+            - generic [ref=e472]: Add to Compare
+            - img [ref=e475]
+          - generic [ref=e477]:
+            - generic [ref=e478]:
+              - generic [ref=e479]: ASUS Vivobook Go 15 AMD Ryzen 5 Quad Core 7520U - (8 GB/512 GB SSD/Windows 11 Home) E1504FA-NJ132WS | ...
+              - generic [ref=e480]:
+                - generic [ref=e482]:
+                  - text: "4.3"
+                  - img [ref=e483]
+                - generic [ref=e485]: 1,625 Ratings & 83 Reviews
+              - list [ref=e487]:
+                - listitem [ref=e488]: • AMD Ryzen 5 Quad Core Processor
+                - listitem [ref=e489]: • 8 GB LPDDR5 RAM
+                - listitem [ref=e490]: • Windows 11 Home Operating System
+                - listitem [ref=e491]: • 512 GB SSD
+                - listitem [ref=e492]: • 39.62 cm (15.6 Inch) Display
+                - listitem [ref=e493]: • Microsoft Office Home 2024 + Microsoft 365 Basic
+                - listitem [ref=e494]: • 1 Year Onsite Warranty
+            - generic [ref=e495]:
+              - generic [ref=e497]:
+                - generic [ref=e498]: ₹38,990
+                - generic [ref=e499]: ₹50,990
+                - generic [ref=e500]: 23% off
+              - img [ref=e502]
+              - generic [ref=e505]: Only 3 left
+              - generic [ref=e507]:
+                - generic [ref=e508]: Upto
+                - generic [ref=e509]: ₹31,100
+                - generic [ref=e510]: Off on Exchange
+        - link "HP 15s Metal Intel Core i3 13th Gen 1315U - (8 GB/512 GB SSD/Windows 11 Home) 15-hr0005TU Thin and Lig... Add to Compare HP 15s Metal Intel Core i3 13th Gen 1315U - (8 GB/512 GB SSD/Windows 11 Home) 15-hr0005TU Thin and Lig... 4.2 98 Ratings & 2 Reviews • Intel Core i3 Processor (13th Gen) • 8 GB DDR4 RAM • Windows 11 Home Operating System • 512 GB SSD • 39.62 cm (15.6 Inch) Display • MS Office Home 2024 + MISC PC Game Pass DA 3M • 1 Year Onsite Warranty ₹43,990 ₹53,327 17% off Upto ₹35,900 Off on Exchange Bank Offer" [ref=e515] [cursor=pointer]:
+          - /url: /hp-15s-metal-intel-core-i3-13th-gen-1315u-8-gb-512-gb-ssd-windows-11-home-15-hr0005tu-thin-light-laptop/p/itmb433fd9435785?pid=COMHBFRJKS4UDSRU&lid=LSTCOMHBFRJKS4UDSRUPUBRZY&marketplace=FLIPKART&q=laptop&store=6bo%2Fb5g&srno=s_1_4&otracker=search&otracker1=search&fm=organic&iid=7820584a-3903-44d2-894e-05e39669d189.COMHBFRJKS4UDSRU.SEARCH&ppt=None&ppn=None&ssid=no6417wssg0000001776079054409&qH=312f91285e048e09&ov_redirect=true
+          - generic [ref=e516]:
+            - img "HP 15s Metal Intel Core i3 13th Gen 1315U - (8 GB/512 GB SSD/Windows 11 Home) 15-hr0005TU Thin and Lig..." [ref=e520]
+            - generic [ref=e526]: Add to Compare
+            - img [ref=e529]
+          - generic [ref=e531]:
+            - generic [ref=e532]:
+              - generic [ref=e533]: HP 15s Metal Intel Core i3 13th Gen 1315U - (8 GB/512 GB SSD/Windows 11 Home) 15-hr0005TU Thin and Lig...
+              - generic [ref=e534]:
+                - generic [ref=e536]:
+                  - text: "4.2"
+                  - img [ref=e537]
+                - generic [ref=e539]: 98 Ratings & 2 Reviews
+              - list [ref=e541]:
+                - listitem [ref=e542]: • Intel Core i3 Processor (13th Gen)
+                - listitem [ref=e543]: • 8 GB DDR4 RAM
+                - listitem [ref=e544]: • Windows 11 Home Operating System
+                - listitem [ref=e545]: • 512 GB SSD
+                - listitem [ref=e546]: • 39.62 cm (15.6 Inch) Display
+                - listitem [ref=e547]: • MS Office Home 2024 + MISC PC Game Pass DA 3M
+                - listitem [ref=e548]: • 1 Year Onsite Warranty
+            - generic [ref=e549]:
+              - generic [ref=e551]:
+                - generic [ref=e552]: ₹43,990
+                - generic [ref=e553]: ₹53,327
+                - generic [ref=e554]: 17% off
+              - img [ref=e556]
+              - generic [ref=e558]:
+                - generic [ref=e559]: Upto
+                - generic [ref=e560]: ₹35,900
+                - generic [ref=e561]: Off on Exchange
+              - generic [ref=e564]: Bank Offer
+        - link "HP Victus AMD Ryzen 7 Hexa Core 7445H - (16 GB/512 GB SSD/Windows 11 Home/4 GB Graphics/NVIDIA GeForce... Add to Compare HP Victus AMD Ryzen 7 Hexa Core 7445H - (16 GB/512 GB SSD/Windows 11 Home/4 GB Graphics/NVIDIA GeForce... 4 23 Ratings & 0 Reviews • AMD Ryzen 7 Hexa Core Processor • 16 GB DDR5 RAM • 64 bit Windows 11 Home Operating System • 512 GB SSD • 39.62 cm (15.6 Inch) Display • MS Office Home 2024 + MISC PC Game Pass DA 3M • 1 Year Limited Warranty ₹65,990 ₹74,024 10% off Bank Offer" [ref=e569] [cursor=pointer]:
+          - /url: /hp-victus-amd-ryzen-7-hexa-core-7445h-16-gb-512-gb-ssd-windows-11-home-4-graphics-nvidia-geforce-rtx-rtx-144-hz-gaming-laptop-15-fb3123ax/p/itm4f0370c166800?pid=COMHJYF9FNBF3UEJ&lid=LSTCOMHJYF9FNBF3UEJZ0FCE2&marketplace=FLIPKART&q=laptop&store=6bo%2Fb5g&srno=s_1_5&otracker=search&otracker1=search&fm=organic&iid=7820584a-3903-44d2-894e-05e39669d189.COMHJYF9FNBF3UEJ.SEARCH&ppt=None&ppn=None&ssid=no6417wssg0000001776079054409&qH=312f91285e048e09&ov_redirect=true
+          - generic [ref=e570]:
+            - img "HP Victus AMD Ryzen 7 Hexa Core 7445H - (16 GB/512 GB SSD/Windows 11 Home/4 GB Graphics/NVIDIA GeForce..." [ref=e574]
+            - generic [ref=e580]: Add to Compare
+            - img [ref=e583]
+          - generic [ref=e585]:
+            - generic [ref=e586]:
+              - generic [ref=e587]: HP Victus AMD Ryzen 7 Hexa Core 7445H - (16 GB/512 GB SSD/Windows 11 Home/4 GB Graphics/NVIDIA GeForce...
+              - generic [ref=e588]:
+                - generic [ref=e590]:
+                  - text: "4"
+                  - img [ref=e591]
+                - generic [ref=e593]: 23 Ratings & 0 Reviews
+              - list [ref=e595]:
+                - listitem [ref=e596]: • AMD Ryzen 7 Hexa Core Processor
+                - listitem [ref=e597]: • 16 GB DDR5 RAM
+                - listitem [ref=e598]: • 64 bit Windows 11 Home Operating System
+                - listitem [ref=e599]: • 512 GB SSD
+                - listitem [ref=e600]: • 39.62 cm (15.6 Inch) Display
+                - listitem [ref=e601]: • MS Office Home 2024 + MISC PC Game Pass DA 3M
+                - listitem [ref=e602]: • 1 Year Limited Warranty
+            - generic [ref=e603]:
+              - generic [ref=e605]:
+                - generic [ref=e606]: ₹65,990
+                - generic [ref=e607]: ₹74,024
+                - generic [ref=e608]: 10% off
+              - img [ref=e610]
+              - generic [ref=e613]: Bank Offer
+        - link "HP 15 (2024) AMD Ryzen 3 Quad Core 7320U - (8 GB/512 GB SSD/Windows 11 Home) 15-fc0500AU / 15-fc0154AU... Add to Compare HP 15 (2024) AMD Ryzen 3 Quad Core 7320U - (8 GB/512 GB SSD/Windows 11 Home) 15-fc0500AU / 15-fc0154AU... 4.2 3,506 Ratings & 251 Reviews • AMD Ryzen 3 Quad Core Processor • 8 GB DDR4 RAM • Windows 11 Operating System • 512 GB SSD • 39.62 cm (15.6 Inch) Display • 1 Year Onsite Warranty ₹37,990 ₹44,783 15% off Only 1 left Upto ₹29,800 Off on Exchange" [ref=e618] [cursor=pointer]:
+          - /url: /hp-15-2024-amd-ryzen-3-quad-core-7320u-8-gb-512-gb-ssd-windows-11-home-15-fc0500au-15-fc0154au-thin-light-laptop/p/itm341b4714ead99?pid=COMH56DFUBTUMXRH&lid=LSTCOMH56DFUBTUMXRHUIRDZB&marketplace=FLIPKART&q=laptop&store=6bo%2Fb5g&srno=s_1_6&otracker=search&otracker1=search&fm=organic&iid=7820584a-3903-44d2-894e-05e39669d189.COMH56DFUBTUMXRH.SEARCH&ppt=None&ppn=None&ssid=no6417wssg0000001776079054409&qH=312f91285e048e09&ov_redirect=true
+          - generic [ref=e619]:
+            - img "HP 15 (2024) AMD Ryzen 3 Quad Core 7320U - (8 GB/512 GB SSD/Windows 11 Home) 15-fc0500AU / 15-fc0154AU..." [ref=e623]
+            - generic [ref=e629]: Add to Compare
+            - img [ref=e632]
+          - generic [ref=e634]:
+            - generic [ref=e635]:
+              - generic [ref=e636]: HP 15 (2024) AMD Ryzen 3 Quad Core 7320U - (8 GB/512 GB SSD/Windows 11 Home) 15-fc0500AU / 15-fc0154AU...
+              - generic [ref=e637]:
+                - generic [ref=e639]:
+                  - text: "4.2"
+                  - img [ref=e640]
+                - generic [ref=e642]: 3,506 Ratings & 251 Reviews
+              - list [ref=e644]:
+                - listitem [ref=e645]: • AMD Ryzen 3 Quad Core Processor
+                - listitem [ref=e646]: • 8 GB DDR4 RAM
+                - listitem [ref=e647]: • Windows 11 Operating System
+                - listitem [ref=e648]: • 512 GB SSD
+                - listitem [ref=e649]: • 39.62 cm (15.6 Inch) Display
+                - listitem [ref=e650]: • 1 Year Onsite Warranty
+            - generic [ref=e651]:
+              - generic [ref=e653]:
+                - generic [ref=e654]: ₹37,990
+                - generic [ref=e655]: ₹44,783
+                - generic [ref=e656]: 15% off
+              - img [ref=e658]
+              - generic [ref=e661]: Only 1 left
+              - generic [ref=e663]:
+                - generic [ref=e664]: Upto
+                - generic [ref=e665]: ₹29,800
+                - generic [ref=e666]: Off on Exchange
+        - link "ASUS Chromebook CX15 Intel Celeron Dual Core N50 - (4 GB/128 GB EMMC Storage/Chrome OS) CX1505CTA-S702... Add to Compare ASUS Chromebook CX15 Intel Celeron Dual Core N50 - (4 GB/128 GB EMMC Storage/Chrome OS) CX1505CTA-S702... 3.8 4 Ratings & 1 Reviews • Intel Celeron Dual Core Processor • 4 GB LPDDR5 RAM • Chrome Operating System • 39.62 cm (15.6 inch) Display • MyASUS • 1 Year Onsite Warranty ₹22,990 ₹26,990 14% off Bank Offer" [ref=e671] [cursor=pointer]:
+          - /url: /asus-chromebook-cx15-intel-celeron-dual-core-n50-4-gb-128-gb-emmc-storage-chrome-os-cx1505cta-s70257-laptop/p/itm4119a57f911bf?pid=COMHKQA34NZEYCRY&lid=LSTCOMHKQA34NZEYCRYGZAOYM&marketplace=FLIPKART&q=laptop&store=6bo%2Fb5g&srno=s_1_7&otracker=search&otracker1=search&fm=organic&iid=7820584a-3903-44d2-894e-05e39669d189.COMHKQA34NZEYCRY.SEARCH&ppt=None&ppn=None&ssid=no6417wssg0000001776079054409&qH=312f91285e048e09&ov_redirect=true
+          - generic [ref=e672]:
+            - img "ASUS Chromebook CX15 Intel Celeron Dual Core N50 - (4 GB/128 GB EMMC Storage/Chrome OS) CX1505CTA-S702..." [ref=e676]
+            - generic [ref=e682]: Add to Compare
+            - img [ref=e685]
+          - generic [ref=e687]:
+            - generic [ref=e688]:
+              - generic [ref=e689]: ASUS Chromebook CX15 Intel Celeron Dual Core N50 - (4 GB/128 GB EMMC Storage/Chrome OS) CX1505CTA-S702...
+              - generic [ref=e690]:
+                - generic [ref=e692]:
+                  - text: "3.8"
+                  - img [ref=e693]
+                - generic [ref=e695]: 4 Ratings & 1 Reviews
+              - list [ref=e697]:
+                - listitem [ref=e698]: • Intel Celeron Dual Core Processor
+                - listitem [ref=e699]: • 4 GB LPDDR5 RAM
+                - listitem [ref=e700]: • Chrome Operating System
+                - listitem [ref=e701]: • 39.62 cm (15.6 inch) Display
+                - listitem [ref=e702]: • MyASUS
+                - listitem [ref=e703]: • 1 Year Onsite Warranty
+            - generic [ref=e704]:
+              - generic [ref=e706]:
+                - generic [ref=e707]: ₹22,990
+                - generic [ref=e708]: ₹26,990
+                - generic [ref=e709]: 14% off
+              - generic [ref=e712]: Bank Offer
+        - link "HP 15 with Backlit Keyboard & Office 2024 AMD Ryzen 7 Octa Core 5825U - (16 GB/512 GB SSD/Windows 11 H... Add to Compare HP 15 with Backlit Keyboard & Office 2024 AMD Ryzen 7 Octa Core 5825U - (16 GB/512 GB SSD/Windows 11 H... 4.1 370 Ratings & 24 Reviews • AMD Ryzen 7 Octa Core Processor • 16 GB DDR4 RAM • Windows 11 Home Operating System • 512 GB SSD • 39.62 cm (15.6 Inch) Display • MS Office Home 2024 + MISC PC Game Pass DA 3M • 1 Year Onsite Warranty ₹54,990 ₹60,248 8% off Only few left Upto ₹39,950 Off on Exchange" [ref=e717] [cursor=pointer]:
+          - /url: /hp-15-backlit-keyboard-office-2024-amd-ryzen-7-octa-core-5825u-16-gb-512-gb-ssd-windows-11-home-15-fc0476au-15-fc0533au-thin-light-laptop/p/itm573d0be23b79c?pid=COMHCY2NKZPHHGHT&lid=LSTCOMHCY2NKZPHHGHTYJMO6Y&marketplace=FLIPKART&q=laptop&store=6bo%2Fb5g&srno=s_1_8&otracker=search&otracker1=search&fm=organic&iid=7820584a-3903-44d2-894e-05e39669d189.COMHCY2NKZPHHGHT.SEARCH&ppt=None&ppn=None&ssid=no6417wssg0000001776079054409&qH=312f91285e048e09&ov_redirect=true
+          - generic [ref=e718]:
+            - img "HP 15 with Backlit Keyboard & Office 2024 AMD Ryzen 7 Octa Core 5825U - (16 GB/512 GB SSD/Windows 11 H..." [ref=e722]
+            - generic [ref=e728]: Add to Compare
+            - img [ref=e731]
+          - generic [ref=e733]:
+            - generic [ref=e734]:
+              - generic [ref=e735]: HP 15 with Backlit Keyboard & Office 2024 AMD Ryzen 7 Octa Core 5825U - (16 GB/512 GB SSD/Windows 11 H...
+              - generic [ref=e736]:
+                - generic [ref=e738]:
+                  - text: "4.1"
+                  - img [ref=e739]
+                - generic [ref=e741]: 370 Ratings & 24 Reviews
+              - list [ref=e743]:
+                - listitem [ref=e744]: • AMD Ryzen 7 Octa Core Processor
+                - listitem [ref=e745]: • 16 GB DDR4 RAM
+                - listitem [ref=e746]: • Windows 11 Home Operating System
+                - listitem [ref=e747]: • 512 GB SSD
+                - listitem [ref=e748]: • 39.62 cm (15.6 Inch) Display
+                - listitem [ref=e749]: • MS Office Home 2024 + MISC PC Game Pass DA 3M
+                - listitem [ref=e750]: • 1 Year Onsite Warranty
+            - generic [ref=e751]:
+              - generic [ref=e753]:
+                - generic [ref=e754]: ₹54,990
+                - generic [ref=e755]: ₹60,248
+                - generic [ref=e756]: 8% off
+              - img [ref=e758]
+              - generic [ref=e761]: Only few left
+              - generic [ref=e763]:
+                - generic [ref=e764]: Upto
+                - generic [ref=e765]: ₹39,950
+                - generic [ref=e766]: Off on Exchange
+        - link "ASUS Vivobook 15, with Backlit Keyboard, Intel Core i3 13th Gen 1315U - (8 GB/512 GB SSD/Windows 11 Ho... Add to Compare ASUS Vivobook 15, with Backlit Keyboard, Intel Core i3 13th Gen 1315U - (8 GB/512 GB SSD/Windows 11 Ho... 4.3 2,931 Ratings & 177 Reviews • Intel Core i3 Processor (13th Gen) • 8 GB DDR4 RAM • Windows 11 Operating System • 512 GB SSD • 39.62 cm (15.6 Inch) Display • 1 Year Onsite warranty ₹39,990 ₹50,990 21% off Only few left Upto ₹31,800 Off on Exchange" [ref=e771] [cursor=pointer]:
+          - /url: /asus-vivobook-15-backlit-keyboard-intel-core-i3-13th-gen-1315u-8-gb-512-gb-ssd-windows-11-home-x1504va-nj320ws-x1504va-bq321ws-thin-light-laptop/p/itm200184e4e0443?pid=COMGYSFGRDEFFPY6&lid=LSTCOMGYSFGRDEFFPY6IFXPZU&marketplace=FLIPKART&q=laptop&store=6bo%2Fb5g&spotlightTagId=default_FkPickId_6bo%2Fb5g&srno=s_1_9&otracker=search&otracker1=search&fm=organic&iid=7820584a-3903-44d2-894e-05e39669d189.COMGYSFGRDEFFPY6.SEARCH&ppt=None&ppn=None&ssid=no6417wssg0000001776079054409&qH=312f91285e048e09&ov_redirect=true
+          - generic [ref=e772]:
+            - img "ASUS Vivobook 15, with Backlit Keyboard, Intel Core i3 13th Gen 1315U - (8 GB/512 GB SSD/Windows 11 Ho..." [ref=e776]
+            - generic [ref=e782]: Add to Compare
+            - img [ref=e785]
+          - generic [ref=e787]:
+            - generic [ref=e788]:
+              - generic [ref=e789]: ASUS Vivobook 15, with Backlit Keyboard, Intel Core i3 13th Gen 1315U - (8 GB/512 GB SSD/Windows 11 Ho...
+              - generic [ref=e790]:
+                - generic [ref=e792]:
+                  - text: "4.3"
+                  - img [ref=e793]
+                - generic [ref=e795]: 2,931 Ratings & 177 Reviews
+              - list [ref=e797]:
+                - listitem [ref=e798]: • Intel Core i3 Processor (13th Gen)
+                - listitem [ref=e799]: • 8 GB DDR4 RAM
+                - listitem [ref=e800]: • Windows 11 Operating System
+                - listitem [ref=e801]: • 512 GB SSD
+                - listitem [ref=e802]: • 39.62 cm (15.6 Inch) Display
+                - listitem [ref=e803]: • 1 Year Onsite warranty
+            - generic [ref=e804]:
+              - generic [ref=e806]:
+                - generic [ref=e807]: ₹39,990
+                - generic [ref=e808]: ₹50,990
+                - generic [ref=e809]: 21% off
+              - img [ref=e811]
+              - generic [ref=e814]: Only few left
+              - generic [ref=e816]:
+                - generic [ref=e817]: Upto
+                - generic [ref=e818]: ₹31,800
+                - generic [ref=e819]: Off on Exchange
+        - link "Acer Aspire Lite AMD Ryzen 3 Quad Core 5300U - (8 GB/512 GB SSD/Windows 11 Home) AL15-41 Thin and Ligh... Add to Compare Acer Aspire Lite AMD Ryzen 3 Quad Core 5300U - (8 GB/512 GB SSD/Windows 11 Home) AL15-41 Thin and Ligh... 4.1 1,524 Ratings & 107 Reviews • AMD Ryzen 3 Quad Core Processor • 8 GB DDR4 RAM • Windows 11 Operating System • 512 GB SSD • 39.62 cm (15.6 Inch) Display • 1 Year Carry-in Warranty ₹39,990 ₹44,990 11% off Upto ₹31,800 Off on Exchange Bank Offer" [ref=e824] [cursor=pointer]:
+          - /url: /acer-aspire-lite-amd-ryzen-3-quad-core-5300u-8-gb-512-gb-ssd-windows-11-home-al15-41-thin-light-laptop/p/itm1bc0bcb4598e7?pid=COMH2TPSM9V7V38F&lid=LSTCOMH2TPSM9V7V38F5SNKCO&marketplace=FLIPKART&q=laptop&store=6bo%2Fb5g&srno=s_1_10&otracker=search&otracker1=search&fm=organic&iid=7820584a-3903-44d2-894e-05e39669d189.COMH2TPSM9V7V38F.SEARCH&ppt=None&ppn=None&ssid=no6417wssg0000001776079054409&qH=312f91285e048e09&ov_redirect=true
+          - generic [ref=e825]:
+            - img "Acer Aspire Lite AMD Ryzen 3 Quad Core 5300U - (8 GB/512 GB SSD/Windows 11 Home) AL15-41 Thin and Ligh..." [ref=e829]
+            - generic [ref=e835]: Add to Compare
+            - img [ref=e838]
+          - generic [ref=e840]:
+            - generic [ref=e841]:
+              - generic [ref=e842]: Acer Aspire Lite AMD Ryzen 3 Quad Core 5300U - (8 GB/512 GB SSD/Windows 11 Home) AL15-41 Thin and Ligh...
+              - generic [ref=e843]:
+                - generic [ref=e845]:
+                  - text: "4.1"
+                  - img [ref=e846]
+                - generic [ref=e848]: 1,524 Ratings & 107 Reviews
+              - list [ref=e850]:
+                - listitem [ref=e851]: • AMD Ryzen 3 Quad Core Processor
+                - listitem [ref=e852]: • 8 GB DDR4 RAM
+                - listitem [ref=e853]: • Windows 11 Operating System
+                - listitem [ref=e854]: • 512 GB SSD
+                - listitem [ref=e855]: • 39.62 cm (15.6 Inch) Display
+                - listitem [ref=e856]: • 1 Year Carry-in Warranty
+            - generic [ref=e857]:
+              - generic [ref=e859]:
+                - generic [ref=e860]: ₹39,990
+                - generic [ref=e861]: ₹44,990
+                - generic [ref=e862]: 11% off
+              - img [ref=e864]
+              - generic [ref=e866]:
+                - generic [ref=e867]: Upto
+                - generic [ref=e868]: ₹31,800
+                - generic [ref=e869]: Off on Exchange
+              - generic [ref=e872]: Bank Offer
+        - link "Lenovo 100e Chromebook Gen 4 MediaTek Kompanio 520 - (4 GB/32 GB EMMC Storage/Chrome OS) 82W00004HA Ch... Add to Compare Lenovo 100e Chromebook Gen 4 MediaTek Kompanio 520 - (4 GB/32 GB EMMC Storage/Chrome OS) 82W00004HA Ch... 4 2,844 Ratings & 211 Reviews • MediaTek Kompanio 520 Processor • 4 GB LPDDR4X RAM • Chrome Operating System • 29.46 cm (11.6 Inch) Display • 1 Year Carry-in Warranty ₹15,990 ₹16,298 1% off Upto ₹13,000 Off on Exchange Bank Offer" [ref=e877] [cursor=pointer]:
+          - /url: /lenovo-100e-chromebook-gen-4-mediatek-kompanio-520-4-gb-32-gb-emmc-storage-chrome-os-82w00004ha/p/itm1ae5f82096ad9?pid=COMHA9FK8YXVUUWA&lid=LSTCOMHA9FK8YXVUUWAAREQMZ&marketplace=FLIPKART&q=laptop&store=6bo%2Fb5g&spotlightTagId=default_BestsellerId_6bo%2Fb5g&srno=s_1_11&otracker=search&otracker1=search&fm=organic&iid=7820584a-3903-44d2-894e-05e39669d189.COMHA9FK8YXVUUWA.SEARCH&ppt=None&ppn=None&ssid=no6417wssg0000001776079054409&qH=312f91285e048e09&ov_redirect=true
+          - generic [ref=e878]:
+            - img "Lenovo 100e Chromebook Gen 4 MediaTek Kompanio 520 - (4 GB/32 GB EMMC Storage/Chrome OS) 82W00004HA Ch..." [ref=e882]
+            - generic [ref=e888]: Add to Compare
+            - img [ref=e891]
+          - generic [ref=e893]:
+            - generic [ref=e894]:
+              - generic [ref=e895]: Lenovo 100e Chromebook Gen 4 MediaTek Kompanio 520 - (4 GB/32 GB EMMC Storage/Chrome OS) 82W00004HA Ch...
+              - generic [ref=e896]:
+                - generic [ref=e898]:
+                  - text: "4"
+                  - img [ref=e899]
+                - generic [ref=e901]: 2,844 Ratings & 211 Reviews
+              - list [ref=e903]:
+                - listitem [ref=e904]: • MediaTek Kompanio 520 Processor
+                - listitem [ref=e905]: • 4 GB LPDDR4X RAM
+                - listitem [ref=e906]: • Chrome Operating System
+                - listitem [ref=e907]: • 29.46 cm (11.6 Inch) Display
+                - listitem [ref=e908]: • 1 Year Carry-in Warranty
+            - generic [ref=e909]:
+              - generic [ref=e911]:
+                - generic [ref=e912]: ₹15,990
+                - generic [ref=e913]: ₹16,298
+                - generic [ref=e914]: 1% off
+              - img [ref=e916]
+              - generic [ref=e918]:
+                - generic [ref=e919]: Upto
+                - generic [ref=e920]: ₹13,000
+                - generic [ref=e921]: Off on Exchange
+              - generic [ref=e924]: Bank Offer
+        - link "Acer Aspire 3 Intel Core i5 13th Gen 1334U - (16 GB/512 GB SSD/Windows 11 Home) A324-53 Thin and Light... Add to Compare Acer Aspire 3 Intel Core i5 13th Gen 1334U - (16 GB/512 GB SSD/Windows 11 Home) A324-53 Thin and Light... 4.3 1,653 Ratings & 106 Reviews • Intel Core i5 Processor (13th Gen) • 16 GB DDR4 RAM • Windows 11 Operating System • 512 GB SSD • 35.56 cm (14 Inch) Display • 1 Year Carry-in Warranty ₹48,990 ₹66,999 26% off Upto ₹39,950 Off on Exchange Bank Offer" [ref=e929] [cursor=pointer]:
+          - /url: /acer-aspire-3-intel-core-i5-13th-gen-1334u-16-gb-512-gb-ssd-windows-11-home-a324-53-thin-light-laptop/p/itm707770fddc7e9?pid=COMH4B6CGZKHKUV3&lid=LSTCOMH4B6CGZKHKUV37HVWQK&marketplace=FLIPKART&q=laptop&store=6bo%2Fb5g&srno=s_1_12&otracker=search&otracker1=search&fm=organic&iid=7820584a-3903-44d2-894e-05e39669d189.COMH4B6CGZKHKUV3.SEARCH&ppt=None&ppn=None&ssid=no6417wssg0000001776079054409&qH=312f91285e048e09&ov_redirect=true
+          - generic [ref=e930]:
+            - img "Acer Aspire 3 Intel Core i5 13th Gen 1334U - (16 GB/512 GB SSD/Windows 11 Home) A324-53 Thin and Light..." [ref=e934]
+            - generic [ref=e940]: Add to Compare
+            - img [ref=e943]
+          - generic [ref=e945]:
+            - generic [ref=e946]:
+              - generic [ref=e947]: Acer Aspire 3 Intel Core i5 13th Gen 1334U - (16 GB/512 GB SSD/Windows 11 Home) A324-53 Thin and Light...
+              - generic [ref=e948]:
+                - generic [ref=e950]:
+                  - text: "4.3"
+                  - img [ref=e951]
+                - generic [ref=e953]: 1,653 Ratings & 106 Reviews
+              - list [ref=e955]:
+                - listitem [ref=e956]: • Intel Core i5 Processor (13th Gen)
+                - listitem [ref=e957]: • 16 GB DDR4 RAM
+                - listitem [ref=e958]: • Windows 11 Operating System
+                - listitem [ref=e959]: • 512 GB SSD
+                - listitem [ref=e960]: • 35.56 cm (14 Inch) Display
+                - listitem [ref=e961]: • 1 Year Carry-in Warranty
+            - generic [ref=e962]:
+              - generic [ref=e964]:
+                - generic [ref=e965]: ₹48,990
+                - generic [ref=e966]: ₹66,999
+                - generic [ref=e967]: 26% off
+              - img [ref=e969]
+              - generic [ref=e971]:
+                - generic [ref=e972]: Upto
+                - generic [ref=e973]: ₹39,950
+                - generic [ref=e974]: Off on Exchange
+              - generic [ref=e977]: Bank Offer
+        - link "ASUS Chromebook CX14 Intel Celeron Dual Core N4500 - (4 GB/128 GB EMMC Storage/Chrome OS) CX1405CKA-NK... Add to Compare ASUS Chromebook CX14 Intel Celeron Dual Core N4500 - (4 GB/128 GB EMMC Storage/Chrome OS) CX1405CKA-NK... 3.9 270 Ratings & 20 Reviews • Intel Celeron Dual Core Processor • 4 GB LPDDR4X RAM • Chrome Operating System • 35.56 cm (14 Inch) Display • MyASUS • 1 Year Onsite Warranty ₹30,990 ₹34,490 10% off Only 1 left Bank Offer" [ref=e982] [cursor=pointer]:
+          - /url: /asus-chromebook-cx14-intel-celeron-dual-core-n4500-4-gb-128-gb-emmc-storage-chrome-os-cx1405cka-nk0155-cx1405cka-s60343/p/itm3869be0531b66?pid=COMHDDZ7HZUJN6ZD&lid=LSTCOMHDDZ7HZUJN6ZD9UQTUE&marketplace=FLIPKART&q=laptop&store=6bo%2Fb5g&srno=s_1_13&otracker=search&otracker1=search&fm=organic&iid=7820584a-3903-44d2-894e-05e39669d189.COMHDDZ7HZUJN6ZD.SEARCH&ppt=None&ppn=None&ssid=no6417wssg0000001776079054409&qH=312f91285e048e09&ov_redirect=true
+          - generic [ref=e983]:
+            - img "ASUS Chromebook CX14 Intel Celeron Dual Core N4500 - (4 GB/128 GB EMMC Storage/Chrome OS) CX1405CKA-NK..." [ref=e987]
+            - generic [ref=e993]: Add to Compare
+            - img [ref=e996]
+          - generic [ref=e998]:
+            - generic [ref=e999]:
+              - generic [ref=e1000]: ASUS Chromebook CX14 Intel Celeron Dual Core N4500 - (4 GB/128 GB EMMC Storage/Chrome OS) CX1405CKA-NK...
+              - generic [ref=e1001]:
+                - generic [ref=e1003]:
+                  - text: "3.9"
+                  - img [ref=e1004]
+                - generic [ref=e1006]: 270 Ratings & 20 Reviews
+              - list [ref=e1008]:
+                - listitem [ref=e1009]: • Intel Celeron Dual Core Processor
+                - listitem [ref=e1010]: • 4 GB LPDDR4X RAM
+                - listitem [ref=e1011]: • Chrome Operating System
+                - listitem [ref=e1012]: • 35.56 cm (14 Inch) Display
+                - listitem [ref=e1013]: • MyASUS
+                - listitem [ref=e1014]: • 1 Year Onsite Warranty
+            - generic [ref=e1015]:
+              - generic [ref=e1017]:
+                - generic [ref=e1018]: ₹30,990
+                - generic [ref=e1019]: ₹34,490
+                - generic [ref=e1020]: 10% off
+              - generic [ref=e1023]: Only 1 left
+              - generic [ref=e1026]: Bank Offer
+        - link "Acer Aspire 3 Intel Core i3 13th Gen 1305U - (16 GB/512 GB SSD/Windows 11 Home) A324-53 Thin and Light... Add to Compare Acer Aspire 3 Intel Core i3 13th Gen 1305U - (16 GB/512 GB SSD/Windows 11 Home) A324-53 Thin and Light... 4.3 3,618 Ratings & 260 Reviews • Intel Core i3 Processor (13th Gen) • 16 GB DDR4 RAM • Windows 11 Operating System • 512 GB SSD • 35.56 cm (14 Inch) Display • 1 Year Carry-in Warranty ₹41,990 ₹44,999 6% off Upto ₹33,700 Off on Exchange Bank Offer" [ref=e1031] [cursor=pointer]:
+          - /url: /acer-aspire-3-intel-core-i3-13th-gen-1305u-16-gb-512-gb-ssd-windows-11-home-a324-53-thin-light-laptop/p/itma6a6812aa712e?pid=COMH4B6CRXD62EPK&lid=LSTCOMH4B6CRXD62EPK3NX1OA&marketplace=FLIPKART&q=laptop&store=6bo%2Fb5g&srno=s_1_14&otracker=search&otracker1=search&fm=organic&iid=7820584a-3903-44d2-894e-05e39669d189.COMH4B6CRXD62EPK.SEARCH&ppt=None&ppn=None&ssid=no6417wssg0000001776079054409&qH=312f91285e048e09&ov_redirect=true
+          - generic [ref=e1032]:
+            - img "Acer Aspire 3 Intel Core i3 13th Gen 1305U - (16 GB/512 GB SSD/Windows 11 Home) A324-53 Thin and Light..." [ref=e1036]
+            - generic [ref=e1042]: Add to Compare
+            - img [ref=e1045]
+          - generic [ref=e1047]:
+            - generic [ref=e1048]:
+              - generic [ref=e1049]: Acer Aspire 3 Intel Core i3 13th Gen 1305U - (16 GB/512 GB SSD/Windows 11 Home) A324-53 Thin and Light...
+              - generic [ref=e1050]:
+                - generic [ref=e1052]:
+                  - text: "4.3"
+                  - img [ref=e1053]
+                - generic [ref=e1055]: 3,618 Ratings & 260 Reviews
+              - list [ref=e1057]:
+                - listitem [ref=e1058]: • Intel Core i3 Processor (13th Gen)
+                - listitem [ref=e1059]: • 16 GB DDR4 RAM
+                - listitem [ref=e1060]: • Windows 11 Operating System
+                - listitem [ref=e1061]: • 512 GB SSD
+                - listitem [ref=e1062]: • 35.56 cm (14 Inch) Display
+                - listitem [ref=e1063]: • 1 Year Carry-in Warranty
+            - generic [ref=e1064]:
+              - generic [ref=e1066]:
+                - generic [ref=e1067]: ₹41,990
+                - generic [ref=e1068]: ₹44,999
+                - generic [ref=e1069]: 6% off
+              - img [ref=e1071]
+              - generic [ref=e1073]:
+                - generic [ref=e1074]: Upto
+                - generic [ref=e1075]: ₹33,700
+                - generic [ref=e1076]: Off on Exchange
+              - generic [ref=e1079]: Bank Offer
+        - link "ASUS Vivobook Go 15 AMD Ryzen 3 Quad Core 7320U - (8 GB/512 GB SSD/Windows 11 Home) E1504FA-NJ130WS | ... Add to Compare ASUS Vivobook Go 15 AMD Ryzen 3 Quad Core 7320U - (8 GB/512 GB SSD/Windows 11 Home) E1504FA-NJ130WS | ... 4.3 2,279 Ratings & 141 Reviews • AMD Ryzen 3 Quad Core Processor • 8 GB LPDDR5 RAM • Windows 11 Home Operating System • 512 GB SSD • 39.62 cm (15.6 Inch) Display • Microsoft Office Home 2024 + Microsoft 365 Basic • 1 Year Onsite Warranty ₹35,990 ₹43,990 18% off Hot Deal Upto ₹28,850 Off on Exchange" [ref=e1084] [cursor=pointer]:
+          - /url: /asus-vivobook-go-15-amd-ryzen-3-quad-core-7320u-8-gb-512-gb-ssd-windows-11-home-e1504fa-nj130ws-e1504fa-bq2322ws-thin-light-laptop/p/itm9af4f3b5de2ff?pid=COMH94992SQ8HYGZ&lid=LSTCOMH94992SQ8HYGZI7SK3K&marketplace=FLIPKART&q=laptop&store=6bo%2Fb5g&srno=s_1_15&otracker=search&otracker1=search&fm=organic&iid=7820584a-3903-44d2-894e-05e39669d189.COMH94992SQ8HYGZ.SEARCH&ppt=None&ppn=None&ssid=no6417wssg0000001776079054409&qH=312f91285e048e09&ov_redirect=true
+          - generic [ref=e1085]:
+            - img "ASUS Vivobook Go 15 AMD Ryzen 3 Quad Core 7320U - (8 GB/512 GB SSD/Windows 11 Home) E1504FA-NJ130WS | ..." [ref=e1089]
+            - generic [ref=e1095]: Add to Compare
+            - img [ref=e1098]
+          - generic [ref=e1100]:
+            - generic [ref=e1101]:
+              - generic [ref=e1102]: ASUS Vivobook Go 15 AMD Ryzen 3 Quad Core 7320U - (8 GB/512 GB SSD/Windows 11 Home) E1504FA-NJ130WS | ...
+              - generic [ref=e1103]:
+                - generic [ref=e1105]:
+                  - text: "4.3"
+                  - img [ref=e1106]
+                - generic [ref=e1108]: 2,279 Ratings & 141 Reviews
+              - list [ref=e1110]:
+                - listitem [ref=e1111]: • AMD Ryzen 3 Quad Core Processor
+                - listitem [ref=e1112]: • 8 GB LPDDR5 RAM
+                - listitem [ref=e1113]: • Windows 11 Home Operating System
+                - listitem [ref=e1114]: • 512 GB SSD
+                - listitem [ref=e1115]: • 39.62 cm (15.6 Inch) Display
+                - listitem [ref=e1116]: • Microsoft Office Home 2024 + Microsoft 365 Basic
+                - listitem [ref=e1117]: • 1 Year Onsite Warranty
+            - generic [ref=e1118]:
+              - generic [ref=e1120]:
+                - generic [ref=e1121]: ₹35,990
+                - generic [ref=e1122]: ₹43,990
+                - generic [ref=e1123]: 18% off
+              - img [ref=e1125]
+              - generic [ref=e1128]: Hot Deal
+              - generic [ref=e1130]:
+                - generic [ref=e1131]: Upto
+                - generic [ref=e1132]: ₹28,850
+                - generic [ref=e1133]: Off on Exchange
+        - link "ASUS Expertbook P1 with 1 Yr ADP Intel Core i3 13th Gen 1315U - (16 GB/512 GB SSD/Windows 11 Home) P15... Add to Compare ASUS Expertbook P1 with 1 Yr ADP Intel Core i3 13th Gen 1315U - (16 GB/512 GB SSD/Windows 11 Home) P15... 4.3 5,717 Ratings & 461 Reviews • Intel Core i3 Processor (13th Gen) • 16 GB DDR5 RAM • Windows 11 Home Operating System • 512 GB SSD • 39.62 cm (15.6 Inch) Display • Included Software- Microsoft Office Home 2024(includes Word, Excel, PowerPoint, and OneNote) (Lifetime Validity ) + Microsoft 365 Basic*(1-Year Validity), McAfee+TM Premium (1 year Validity) • 1 Year Onsite Warranty ₹52,690 ₹74,990 29% off Only 1 left Bank Offer" [ref=e1138] [cursor=pointer]:
+          - /url: /asus-expertbook-p1-1-yr-adp-intel-core-i3-13th-gen-1315u-16-gb-512-gb-ssd-windows-11-home-p1503cva-s71074ws-thin-light-laptop/p/itmf84b442d31b6b?pid=COMH8Z2QENXVKHGX&lid=LSTCOMH8Z2QENXVKHGXPMW7YG&marketplace=FLIPKART&q=laptop&store=6bo%2Fb5g&srno=s_1_16&otracker=search&otracker1=search&fm=organic&iid=7820584a-3903-44d2-894e-05e39669d189.COMH8Z2QENXVKHGX.SEARCH&ppt=None&ppn=None&ssid=no6417wssg0000001776079054409&qH=312f91285e048e09&ov_redirect=true
+          - generic [ref=e1139]:
+            - img "ASUS Expertbook P1 with 1 Yr ADP Intel Core i3 13th Gen 1315U - (16 GB/512 GB SSD/Windows 11 Home) P15..." [ref=e1143]
+            - generic [ref=e1149]: Add to Compare
+            - img [ref=e1152]
+          - generic [ref=e1154]:
+            - generic [ref=e1155]:
+              - generic [ref=e1156]: ASUS Expertbook P1 with 1 Yr ADP Intel Core i3 13th Gen 1315U - (16 GB/512 GB SSD/Windows 11 Home) P15...
+              - generic [ref=e1157]:
+                - generic [ref=e1159]:
+                  - text: "4.3"
+                  - img [ref=e1160]
+                - generic [ref=e1162]: 5,717 Ratings & 461 Reviews
+              - list [ref=e1164]:
+                - listitem [ref=e1165]: • Intel Core i3 Processor (13th Gen)
+                - listitem [ref=e1166]: • 16 GB DDR5 RAM
+                - listitem [ref=e1167]: • Windows 11 Home Operating System
+                - listitem [ref=e1168]: • 512 GB SSD
+                - listitem [ref=e1169]: • 39.62 cm (15.6 Inch) Display
+                - listitem [ref=e1170]: • Included Software- Microsoft Office Home 2024(includes Word, Excel, PowerPoint, and OneNote) (Lifetime Validity ) + Microsoft 365 Basic*(1-Year Validity), McAfee+TM Premium (1 year Validity)
+                - listitem [ref=e1171]: • 1 Year Onsite Warranty
+            - generic [ref=e1172]:
+              - generic [ref=e1174]:
+                - generic [ref=e1175]: ₹52,690
+                - generic [ref=e1176]: ₹74,990
+                - generic [ref=e1177]: 29% off
+              - generic [ref=e1180]: Only 1 left
+              - generic [ref=e1183]: Bank Offer
+        - link "ASUS Vivobook Go 15 (2025) with Office 2024 + M365 Basic*, Backlit Keyboard, AMD Ryzen 5 Quad Core 752... Add to Compare ASUS Vivobook Go 15 (2025) with Office 2024 + M365 Basic*, Backlit Keyboard, AMD Ryzen 5 Quad Core 752... 4.3 1,625 Ratings & 83 Reviews • AMD Ryzen 5 Quad Core Processor • 16 GB LPDDR5 RAM • Windows 11 Home Operating System • 512 GB SSD • 39.62 cm (15.6 Inch) Display • Microsoft Office Home 2024 (Lifetime Validity ) + Microsoft 365 Basic*(1-Year Validity), McAfee 1 year • 1 Year Onsite Warranty ₹43,990 ₹52,990 16% off Only 1 left Upto ₹35,900 Off on Exchange" [ref=e1188] [cursor=pointer]:
+          - /url: /asus-vivobook-go-15-2025-office-2024-m365-basic-backlit-keyboard-amd-ryzen-5-quad-core-7520u-16-gb-512-gb-ssd-windows-11-home-e1504fa-bq2543ws-thin-light-laptop/p/itmef216cf26f85c?pid=COMHCQ5EJAN4SYC7&lid=LSTCOMHCQ5EJAN4SYC7AENXD4&marketplace=FLIPKART&q=laptop&store=6bo%2Fb5g&srno=s_1_17&otracker=search&otracker1=search&fm=organic&iid=7820584a-3903-44d2-894e-05e39669d189.COMHCQ5EJAN4SYC7.SEARCH&ppt=None&ppn=None&ssid=no6417wssg0000001776079054409&qH=312f91285e048e09&ov_redirect=true
+          - generic [ref=e1189]:
+            - img "ASUS Vivobook Go 15 (2025) with Office 2024 + M365 Basic*, Backlit Keyboard, AMD Ryzen 5 Quad Core 752..." [ref=e1193]
+            - generic [ref=e1199]: Add to Compare
+            - img [ref=e1202]
+          - generic [ref=e1204]:
+            - generic [ref=e1205]:
+              - generic [ref=e1206]: ASUS Vivobook Go 15 (2025) with Office 2024 + M365 Basic*, Backlit Keyboard, AMD Ryzen 5 Quad Core 752...
+              - generic [ref=e1207]:
+                - generic [ref=e1209]:
+                  - text: "4.3"
+                  - img [ref=e1210]
+                - generic [ref=e1212]: 1,625 Ratings & 83 Reviews
+              - list [ref=e1214]:
+                - listitem [ref=e1215]: • AMD Ryzen 5 Quad Core Processor
+                - listitem [ref=e1216]: • 16 GB LPDDR5 RAM
+                - listitem [ref=e1217]: • Windows 11 Home Operating System
+                - listitem [ref=e1218]: • 512 GB SSD
+                - listitem [ref=e1219]: • 39.62 cm (15.6 Inch) Display
+                - listitem [ref=e1220]: • Microsoft Office Home 2024 (Lifetime Validity ) + Microsoft 365 Basic*(1-Year Validity), McAfee 1 year
+                - listitem [ref=e1221]: • 1 Year Onsite Warranty
+            - generic [ref=e1222]:
+              - generic [ref=e1224]:
+                - generic [ref=e1225]: ₹43,990
+                - generic [ref=e1226]: ₹52,990
+                - generic [ref=e1227]: 16% off
+              - img [ref=e1229]
+              - generic [ref=e1232]: Only 1 left
+              - generic [ref=e1234]:
+                - generic [ref=e1235]: Upto
+                - generic [ref=e1236]: ₹35,900
+                - generic [ref=e1237]: Off on Exchange
+        - link "Lenovo Chromebook MediaTek Kompanio 520 - (8 GB/128 GB EMMC Storage/Chrome OS) 14M868 Thin and Light L... Add to Compare Lenovo Chromebook MediaTek Kompanio 520 - (8 GB/128 GB EMMC Storage/Chrome OS) 14M868 Thin and Light L... 3.9 3,820 Ratings & 334 Reviews • MediaTek Kompanio 520 Processor • 8 GB LPDDR4X RAM • Chrome Operating System • 35.56 cm (14 Inch) Display • 1 Year Carry-in Warranty ₹24,990 ₹30,790 18% off Upto ₹23,000 Off on Exchange Bank Offer" [ref=e1242] [cursor=pointer]:
+          - /url: /lenovo-chromebook-mediatek-kompanio-520-8-gb-128-gb-emmc-storage-chrome-os-14m868-thin-light-laptop/p/itm4dc67999fe3de?pid=COMGTR89FPA5ZWVC&lid=LSTCOMGTR89FPA5ZWVCQYXZ35&marketplace=FLIPKART&q=laptop&store=6bo%2Fb5g&spotlightTagId=default_TrendingId_6bo%2Fb5g&srno=s_1_18&otracker=search&otracker1=search&fm=organic&iid=7820584a-3903-44d2-894e-05e39669d189.COMGTR89FPA5ZWVC.SEARCH&ppt=None&ppn=None&ssid=no6417wssg0000001776079054409&qH=312f91285e048e09&ov_redirect=true
+          - generic [ref=e1243]:
+            - img "Lenovo Chromebook MediaTek Kompanio 520 - (8 GB/128 GB EMMC Storage/Chrome OS) 14M868 Thin and Light L..." [ref=e1247]
+            - generic [ref=e1253]: Add to Compare
+            - img [ref=e1256]
+          - generic [ref=e1258]:
+            - generic [ref=e1259]:
+              - generic [ref=e1260]: Lenovo Chromebook MediaTek Kompanio 520 - (8 GB/128 GB EMMC Storage/Chrome OS) 14M868 Thin and Light L...
+              - generic [ref=e1261]:
+                - generic [ref=e1263]:
+                  - text: "3.9"
+                  - img [ref=e1264]
+                - generic [ref=e1266]: 3,820 Ratings & 334 Reviews
+              - list [ref=e1268]:
+                - listitem [ref=e1269]: • MediaTek Kompanio 520 Processor
+                - listitem [ref=e1270]: • 8 GB LPDDR4X RAM
+                - listitem [ref=e1271]: • Chrome Operating System
+                - listitem [ref=e1272]: • 35.56 cm (14 Inch) Display
+                - listitem [ref=e1273]: • 1 Year Carry-in Warranty
+            - generic [ref=e1274]:
+              - generic [ref=e1276]:
+                - generic [ref=e1277]: ₹24,990
+                - generic [ref=e1278]: ₹30,790
+                - generic [ref=e1279]: 18% off
+              - generic [ref=e1281]:
+                - generic [ref=e1282]: Upto
+                - generic [ref=e1283]: ₹23,000
+                - generic [ref=e1284]: Off on Exchange
+              - generic [ref=e1287]: Bank Offer
+        - link "HP Victus AI AMD Ryzen 7 Octa Core NA - (24 GB/1 TB SSD/Windows 11 Home/8 GB Graphics/NVIDIA GeForce R... Add to Compare HP Victus AI AMD Ryzen 7 Octa Core NA - (24 GB/1 TB SSD/Windows 11 Home/8 GB Graphics/NVIDIA GeForce R... 4.5 408 Ratings & 33 Reviews • AMD Ryzen 7 Octa Core Processor • 24 GB DDR5 RAM • Windows 11 Home Operating System • 1 TB SSD • 39.62 cm (15.6 Inch) Display • MS Office Home 2024 + MISC PC Game Pass DA 3M • 1 Year Onsite Warranty ₹1,08,000 ₹1,45,000 25% off Only 1 left Bank Offer" [ref=e1292] [cursor=pointer]:
+          - /url: /hp-victus-ai-amd-ryzen-7-octa-core-na-24-gb-1-tb-ssd-windows-11-home-8-gb-graphics-nvidia-geforce-rtx-5050-15-fb3185ax-gaming-laptop/p/itm08bbf58218363?pid=COMHDZVEE22P67WR&lid=LSTCOMHDZVEE22P67WRE4DX1G&marketplace=FLIPKART&q=laptop&store=6bo%2Fb5g&srno=s_1_19&otracker=search&otracker1=search&fm=organic&iid=7820584a-3903-44d2-894e-05e39669d189.COMHDZVEE22P67WR.SEARCH&ppt=None&ppn=None&ssid=no6417wssg0000001776079054409&qH=312f91285e048e09&ov_redirect=true
+          - generic [ref=e1293]:
+            - img "HP Victus AI AMD Ryzen 7 Octa Core NA - (24 GB/1 TB SSD/Windows 11 Home/8 GB Graphics/NVIDIA GeForce R..." [ref=e1297]
+            - generic [ref=e1303]: Add to Compare
+            - img [ref=e1306]
+          - generic [ref=e1308]:
+            - generic [ref=e1309]:
+              - generic [ref=e1310]: HP Victus AI AMD Ryzen 7 Octa Core NA - (24 GB/1 TB SSD/Windows 11 Home/8 GB Graphics/NVIDIA GeForce R...
+              - generic [ref=e1311]:
+                - generic [ref=e1313]:
+                  - text: "4.5"
+                  - img [ref=e1314]
+                - generic [ref=e1316]: 408 Ratings & 33 Reviews
+              - list [ref=e1318]:
+                - listitem [ref=e1319]: • AMD Ryzen 7 Octa Core Processor
+                - listitem [ref=e1320]: • 24 GB DDR5 RAM
+                - listitem [ref=e1321]: • Windows 11 Home Operating System
+                - listitem [ref=e1322]: • 1 TB SSD
+                - listitem [ref=e1323]: • 39.62 cm (15.6 Inch) Display
+                - listitem [ref=e1324]: • MS Office Home 2024 + MISC PC Game Pass DA 3M
+                - listitem [ref=e1325]: • 1 Year Onsite Warranty
+            - generic [ref=e1326]:
+              - generic [ref=e1328]:
+                - generic [ref=e1329]: ₹1,08,000
+                - generic [ref=e1330]: ₹1,45,000
+                - generic [ref=e1331]: 25% off
+              - generic [ref=e1334]: Only 1 left
+              - generic [ref=e1337]: Bank Offer
+        - link "ASUS Expertbook P1 with 1 Yr ADP Intel Core i3 13th Gen 1315U - (16 GB/512 GB SSD/Windows 11 Home) P14... Add to Compare ASUS Expertbook P1 with 1 Yr ADP Intel Core i3 13th Gen 1315U - (16 GB/512 GB SSD/Windows 11 Home) P14... 4.3 5,717 Ratings & 461 Reviews • Intel Core i3 Processor (13th Gen) • 16 GB DDR5 RAM • Windows 11 Home Operating System • 512 GB SSD • 35.56 cm (14 Inch) Display • Included Software- Microsoft Office Home 2024(includes Word, Excel, PowerPoint, and OneNote) (Lifetime Validity ) + Microsoft 365 Basic*(1-Year Validity), McAfee+TM Premium (1 year Validity) • 1 Year Onsite Warranty ₹46,985 ₹69,990 32% off Only 1 left Bank Offer" [ref=e1342] [cursor=pointer]:
+          - /url: /asus-expertbook-p1-1-yr-adp-intel-core-i3-13th-gen-1315u-16-gb-512-gb-ssd-windows-11-home-p1403cva-s60938ws-thin-light-laptop/p/itm0af4b81838b5b?pid=COMH8Z2QAWCCUCSP&lid=LSTCOMH8Z2QAWCCUCSPVBSHAZ&marketplace=FLIPKART&q=laptop&store=6bo%2Fb5g&srno=s_1_20&otracker=search&otracker1=search&fm=organic&iid=7820584a-3903-44d2-894e-05e39669d189.COMH8Z2QAWCCUCSP.SEARCH&ppt=None&ppn=None&ssid=no6417wssg0000001776079054409&qH=312f91285e048e09&ov_redirect=true
+          - generic [ref=e1343]:
+            - img "ASUS Expertbook P1 with 1 Yr ADP Intel Core i3 13th Gen 1315U - (16 GB/512 GB SSD/Windows 11 Home) P14..." [ref=e1347]
+            - generic [ref=e1353]: Add to Compare
+            - img [ref=e1356]
+          - generic [ref=e1358]:
+            - generic [ref=e1359]:
+              - generic [ref=e1360]: ASUS Expertbook P1 with 1 Yr ADP Intel Core i3 13th Gen 1315U - (16 GB/512 GB SSD/Windows 11 Home) P14...
+              - generic [ref=e1361]:
+                - generic [ref=e1363]:
+                  - text: "4.3"
+                  - img [ref=e1364]
+                - generic [ref=e1366]: 5,717 Ratings & 461 Reviews
+              - list [ref=e1368]:
+                - listitem [ref=e1369]: • Intel Core i3 Processor (13th Gen)
+                - listitem [ref=e1370]: • 16 GB DDR5 RAM
+                - listitem [ref=e1371]: • Windows 11 Home Operating System
+                - listitem [ref=e1372]: • 512 GB SSD
+                - listitem [ref=e1373]: • 35.56 cm (14 Inch) Display
+                - listitem [ref=e1374]: • Included Software- Microsoft Office Home 2024(includes Word, Excel, PowerPoint, and OneNote) (Lifetime Validity ) + Microsoft 365 Basic*(1-Year Validity), McAfee+TM Premium (1 year Validity)
+                - listitem [ref=e1375]: • 1 Year Onsite Warranty
+            - generic [ref=e1376]:
+              - generic [ref=e1378]:
+                - generic [ref=e1379]: ₹46,985
+                - generic [ref=e1380]: ₹69,990
+                - generic [ref=e1381]: 32% off
+              - generic [ref=e1384]: Only 1 left
+              - generic [ref=e1387]: Bank Offer
+        - link "Acer Aspire 3 Backlit AMD Ryzen 7 Octa Core 7730U - (16 GB/512 GB SSD/Windows 11 Home) Aspire AS15 - 4... Add to Compare Acer Aspire 3 Backlit AMD Ryzen 7 Octa Core 7730U - (16 GB/512 GB SSD/Windows 11 Home) Aspire AS15 - 4... 4.1 1,882 Ratings & 145 Reviews • AMD Ryzen 7 Octa Core Processor • 16 GB DDR4 RAM • Windows 11 Operating System • 512 GB SSD • 39.62 cm (15.6 Inch) Display • 1 Year Carry-in Warranty ₹59,256 ₹72,990 18% off Only 1 left Bank Offer" [ref=e1392] [cursor=pointer]:
+          - /url: /acer-aspire-3-backlit-amd-ryzen-7-octa-core-7730u-16-gb-512-gb-ssd-windows-11-home-as15-42-thin-light-laptop/p/itmdaf15e01a1d1a?pid=COMH397XPF4Z3BMX&lid=LSTCOMH397XPF4Z3BMXPLYCLB&marketplace=FLIPKART&q=laptop&store=6bo%2Fb5g&srno=s_1_21&otracker=search&otracker1=search&fm=organic&iid=7820584a-3903-44d2-894e-05e39669d189.COMH397XPF4Z3BMX.SEARCH&ppt=None&ppn=None&ssid=no6417wssg0000001776079054409&qH=312f91285e048e09&ov_redirect=true
+          - generic [ref=e1393]:
+            - img "Acer Aspire 3 Backlit AMD Ryzen 7 Octa Core 7730U - (16 GB/512 GB SSD/Windows 11 Home) Aspire AS15 - 4..." [ref=e1397]
+            - generic [ref=e1403]: Add to Compare
+            - img [ref=e1406]
+          - generic [ref=e1408]:
+            - generic [ref=e1409]:
+              - generic [ref=e1410]: Acer Aspire 3 Backlit AMD Ryzen 7 Octa Core 7730U - (16 GB/512 GB SSD/Windows 11 Home) Aspire AS15 - 4...
+              - generic [ref=e1411]:
+                - generic [ref=e1413]:
+                  - text: "4.1"
+                  - img [ref=e1414]
+                - generic [ref=e1416]: 1,882 Ratings & 145 Reviews
+              - list [ref=e1418]:
+                - listitem [ref=e1419]: • AMD Ryzen 7 Octa Core Processor
+                - listitem [ref=e1420]: • 16 GB DDR4 RAM
+                - listitem [ref=e1421]: • Windows 11 Operating System
+                - listitem [ref=e1422]: • 512 GB SSD
+                - listitem [ref=e1423]: • 39.62 cm (15.6 Inch) Display
+                - listitem [ref=e1424]: • 1 Year Carry-in Warranty
+            - generic [ref=e1425]:
+              - generic [ref=e1427]:
+                - generic [ref=e1428]: ₹59,256
+                - generic [ref=e1429]: ₹72,990
+                - generic [ref=e1430]: 18% off
+              - generic [ref=e1433]: Only 1 left
+              - generic [ref=e1436]: Bank Offer
+        - link "Acer Aspire 3 Intel Pentium Quad Core N4500 - (12 GB/512 GB SSD/Windows 11 Home) A325-45 Thin and Ligh... Add to Compare Acer Aspire 3 Intel Pentium Quad Core N4500 - (12 GB/512 GB SSD/Windows 11 Home) A325-45 Thin and Ligh... 3.9 3,838 Ratings & 286 Reviews • Intel Pentium Quad Core Processor • 12 GB LPDDR4X RAM • Windows 11 Home Operating System • 512 GB SSD • 39.62 cm (15.6 Inch) Display • 1 Year International Travelers Warranty (ITW) ₹39,990 ₹46,990 14% off Upto ₹31,800 Off on Exchange Bank Offer" [ref=e1441] [cursor=pointer]:
+          - /url: /acer-aspire-3-intel-pentium-quad-core-n4500-12-gb-512-gb-ssd-windows-11-home-a325-45-thin-light-laptop/p/itm9ca67a1a3ea22?pid=COMH59ENQYHDYJGX&lid=LSTCOMH59ENQYHDYJGX1QWEL9&marketplace=FLIPKART&q=laptop&store=6bo%2Fb5g&srno=s_1_22&otracker=search&otracker1=search&fm=organic&iid=7820584a-3903-44d2-894e-05e39669d189.COMH59ENQYHDYJGX.SEARCH&ppt=None&ppn=None&ssid=no6417wssg0000001776079054409&qH=312f91285e048e09&ov_redirect=true
+          - generic [ref=e1442]:
+            - img "Acer Aspire 3 Intel Pentium Quad Core N4500 - (12 GB/512 GB SSD/Windows 11 Home) A325-45 Thin and Ligh..." [ref=e1446]
+            - generic [ref=e1452]: Add to Compare
+            - img [ref=e1455]
+          - generic [ref=e1457]:
+            - generic [ref=e1458]:
+              - generic [ref=e1459]: Acer Aspire 3 Intel Pentium Quad Core N4500 - (12 GB/512 GB SSD/Windows 11 Home) A325-45 Thin and Ligh...
+              - generic [ref=e1460]:
+                - generic [ref=e1462]:
+                  - text: "3.9"
+                  - img [ref=e1463]
+                - generic [ref=e1465]: 3,838 Ratings & 286 Reviews
+              - list [ref=e1467]:
+                - listitem [ref=e1468]: • Intel Pentium Quad Core Processor
+                - listitem [ref=e1469]: • 12 GB LPDDR4X RAM
+                - listitem [ref=e1470]: • Windows 11 Home Operating System
+                - listitem [ref=e1471]: • 512 GB SSD
+                - listitem [ref=e1472]: • 39.62 cm (15.6 Inch) Display
+                - listitem [ref=e1473]: • 1 Year International Travelers Warranty (ITW)
+            - generic [ref=e1474]:
+              - generic [ref=e1476]:
+                - generic [ref=e1477]: ₹39,990
+                - generic [ref=e1478]: ₹46,990
+                - generic [ref=e1479]: 14% off
+              - generic [ref=e1481]:
+                - generic [ref=e1482]: Upto
+                - generic [ref=e1483]: ₹31,800
+                - generic [ref=e1484]: Off on Exchange
+              - generic [ref=e1487]: Bank Offer
+        - link "ASUS Vivobook Go 14 (2025) with Office 2024 + M365 Basic* AMD Ryzen 3 Quad Core 7320U - (8 GB/512 GB S... Add to Compare ASUS Vivobook Go 14 (2025) with Office 2024 + M365 Basic* AMD Ryzen 3 Quad Core 7320U - (8 GB/512 GB S... 4.2 3,268 Ratings & 292 Reviews • AMD Ryzen 3 Quad Core Processor • 8 GB LPDDR5 RAM • Windows 11 Home Operating System • 512 GB SSD • 35.56 cm (14 Inch) Display • Microsoft Office Home 2024 (Lifetime Validity ) + Microsoft 365 Basic*(1-Year Validity), McAfee 1 year • 1 Year Onsite Warranty ₹43,990 Upto ₹35,900 Off on Exchange Bank Offer" [ref=e1492] [cursor=pointer]:
+          - /url: /asus-vivobook-go-14-2025-office-2024-m365-basic-amd-ryzen-3-quad-core-7320u-8-gb-512-gb-ssd-windows-11-home-e1404fa-nk3325ws-e1404fa-eb2322ws-e1404fa-eb901ws-thin-light-laptop/p/itm7939cfb8266f7?pid=COMH9SJ9JFGNNUMH&lid=LSTCOMH9SJ9JFGNNUMHM1MVVB&marketplace=FLIPKART&q=laptop&store=6bo%2Fb5g&srno=s_1_23&otracker=search&otracker1=search&fm=organic&iid=7820584a-3903-44d2-894e-05e39669d189.COMH9SJ9JFGNNUMH.SEARCH&ppt=None&ppn=None&ssid=no6417wssg0000001776079054409&qH=312f91285e048e09&ov_redirect=true
+          - generic [ref=e1493]:
+            - img "ASUS Vivobook Go 14 (2025) with Office 2024 + M365 Basic* AMD Ryzen 3 Quad Core 7320U - (8 GB/512 GB S..." [ref=e1497]
+            - generic [ref=e1503]: Add to Compare
+            - img [ref=e1506]
+          - generic [ref=e1508]:
+            - generic [ref=e1509]:
+              - generic [ref=e1510]: ASUS Vivobook Go 14 (2025) with Office 2024 + M365 Basic* AMD Ryzen 3 Quad Core 7320U - (8 GB/512 GB S...
+              - generic [ref=e1511]:
+                - generic [ref=e1513]:
+                  - text: "4.2"
+                  - img [ref=e1514]
+                - generic [ref=e1516]: 3,268 Ratings & 292 Reviews
+              - list [ref=e1518]:
+                - listitem [ref=e1519]: • AMD Ryzen 3 Quad Core Processor
+                - listitem [ref=e1520]: • 8 GB LPDDR5 RAM
+                - listitem [ref=e1521]: • Windows 11 Home Operating System
+                - listitem [ref=e1522]: • 512 GB SSD
+                - listitem [ref=e1523]: • 35.56 cm (14 Inch) Display
+                - listitem [ref=e1524]: • Microsoft Office Home 2024 (Lifetime Validity ) + Microsoft 365 Basic*(1-Year Validity), McAfee 1 year
+                - listitem [ref=e1525]: • 1 Year Onsite Warranty
+            - generic [ref=e1526]:
+              - generic [ref=e1529]: ₹43,990
+              - img [ref=e1531]
+              - generic [ref=e1533]:
+                - generic [ref=e1534]: Upto
+                - generic [ref=e1535]: ₹35,900
+                - generic [ref=e1536]: Off on Exchange
+              - generic [ref=e1539]: Bank Offer
+        - link "Lenovo IdeaPad Slim 3 AMD Ryzen 7 Octa Core 8840H Office 2024 and Backlit Keyboard AMD Ryzen 7 Octa Co... Add to Compare Lenovo IdeaPad Slim 3 AMD Ryzen 7 Octa Core 8840H Office 2024 and Backlit Keyboard AMD Ryzen 7 Octa Co... 4.4 96 Ratings & 10 Reviews • AMD Ryzen 7 Octa Core Processor • 24 GB DDR5 RAM • Windows 11 Home Operating System • 1 TB SSD • 38.86 cm (15.3 Inch) Display • Office Home 2024 • 1 Year Onsite Warranty ₹82,990 ₹94,890 12% off Upto ₹46,050 Off on Exchange Bank Offer" [ref=e1544] [cursor=pointer]:
+          - /url: /lenovo-ideapad-slim-3-amd-ryzen-7-octa-core-8840h-office-2024-backlit-keyboard-8840hs-24-gb-1-tb-ssd-windows-11-home-15ahp10-thin-light-laptop/p/itm39c8550e0d65e?pid=COMHDYG7DMGRZETR&lid=LSTCOMHDYG7DMGRZETRPBL0T3&marketplace=FLIPKART&q=laptop&store=6bo%2Fb5g&srno=s_1_24&otracker=search&otracker1=search&fm=organic&iid=7820584a-3903-44d2-894e-05e39669d189.COMHDYG7DMGRZETR.SEARCH&ppt=None&ppn=None&ssid=no6417wssg0000001776079054409&qH=312f91285e048e09&ov_redirect=true
+          - generic [ref=e1545]:
+            - img "Lenovo IdeaPad Slim 3 AMD Ryzen 7 Octa Core 8840H Office 2024 and Backlit Keyboard AMD Ryzen 7 Octa Co..." [ref=e1549]
+            - generic [ref=e1555]: Add to Compare
+            - img [ref=e1558]
+          - generic [ref=e1560]:
+            - generic [ref=e1561]:
+              - generic [ref=e1562]: Lenovo IdeaPad Slim 3 AMD Ryzen 7 Octa Core 8840H Office 2024 and Backlit Keyboard AMD Ryzen 7 Octa Co...
+              - generic [ref=e1563]:
+                - generic [ref=e1565]:
+                  - text: "4.4"
+                  - img [ref=e1566]
+                - generic [ref=e1568]: 96 Ratings & 10 Reviews
+              - list [ref=e1570]:
+                - listitem [ref=e1571]: • AMD Ryzen 7 Octa Core Processor
+                - listitem [ref=e1572]: • 24 GB DDR5 RAM
+                - listitem [ref=e1573]: • Windows 11 Home Operating System
+                - listitem [ref=e1574]: • 1 TB SSD
+                - listitem [ref=e1575]: • 38.86 cm (15.3 Inch) Display
+                - listitem [ref=e1576]: • Office Home 2024
+                - listitem [ref=e1577]: • 1 Year Onsite Warranty
+            - generic [ref=e1578]:
+              - generic [ref=e1580]:
+                - generic [ref=e1581]: ₹82,990
+                - generic [ref=e1582]: ₹94,890
+                - generic [ref=e1583]: 12% off
+              - img [ref=e1585]
+              - generic [ref=e1587]:
+                - generic [ref=e1588]: Upto
+                - generic [ref=e1589]: ₹46,050
+                - generic [ref=e1590]: Off on Exchange
+              - generic [ref=e1593]: Bank Offer
+        - generic [ref=e1596]:
+          - generic [ref=e1597]: Page 1 of 92
+          - navigation [ref=e1598]:
+            - link "1" [ref=e1599] [cursor=pointer]:
+              - /url: /search?q=laptop&otracker=search&otracker1=search&marketplace=FLIPKART&as-show=off&as=off&page=1
+            - link "2" [ref=e1600] [cursor=pointer]:
+              - /url: /search?q=laptop&otracker=search&otracker1=search&marketplace=FLIPKART&as-show=off&as=off&page=2
+            - link "3" [ref=e1601] [cursor=pointer]:
+              - /url: /search?q=laptop&otracker=search&otracker1=search&marketplace=FLIPKART&as-show=off&as=off&page=3
+            - link "4" [ref=e1602] [cursor=pointer]:
+              - /url: /search?q=laptop&otracker=search&otracker1=search&marketplace=FLIPKART&as-show=off&as=off&page=4
+            - link "5" [ref=e1603] [cursor=pointer]:
+              - /url: /search?q=laptop&otracker=search&otracker1=search&marketplace=FLIPKART&as-show=off&as=off&page=5
+            - link "6" [ref=e1604] [cursor=pointer]:
+              - /url: /search?q=laptop&otracker=search&otracker1=search&marketplace=FLIPKART&as-show=off&as=off&page=6
+            - link "7" [ref=e1605] [cursor=pointer]:
+              - /url: /search?q=laptop&otracker=search&otracker1=search&marketplace=FLIPKART&as-show=off&as=off&page=7
+            - link "8" [ref=e1606] [cursor=pointer]:
+              - /url: /search?q=laptop&otracker=search&otracker1=search&marketplace=FLIPKART&as-show=off&as=off&page=8
+            - link "9" [ref=e1607] [cursor=pointer]:
+              - /url: /search?q=laptop&otracker=search&otracker1=search&marketplace=FLIPKART&as-show=off&as=off&page=9
+            - link "10" [ref=e1608] [cursor=pointer]:
+              - /url: /search?q=laptop&otracker=search&otracker1=search&marketplace=FLIPKART&as-show=off&as=off&page=10
+            - link "Next" [ref=e1609] [cursor=pointer]:
+              - /url: /search?q=laptop&otracker=search&otracker1=search&marketplace=FLIPKART&as-show=off&as=off&page=2
+        - generic [ref=e1611]:
+          - text: Did you find what you were looking for?
+          - generic [ref=e1612]:
+            - generic [ref=e1613] [cursor=pointer]: "Yes"
+            - generic [ref=e1614] [cursor=pointer]: "No"
+    - generic [ref=e1616]:
+      - generic [ref=e1617]: Reviews for Popular Laptops
+      - generic [ref=e1618]:
+        - generic [ref=e1619]:
+          - generic [ref=e1621]:
+            - img "Lenovo Chromebook MediaTek Kompanio 520 - (8 GB/128 GB EMMC Storage/Chrome OS) 14M868 Thin and Light Laptop"
+          - generic [ref=e1622]:
+            - link "1. Lenovo Chromebook MediaTek ... 3.9 3,820 Ratings&334 Reviews ₹24,990 18% off" [ref=e1623] [cursor=pointer]:
+              - /url: /lenovo-chromebook-mediatek-kompanio-520-8-gb-128-gb-emmc-storage-chrome-os-14m868-thin-light-laptop/p/itm4dc67999fe3de?pid=COMGTR89FPA5ZWVC&marketplace=FLIPKART&ov_redirect=true
+              - generic [ref=e1625]: 1. Lenovo Chromebook MediaTek ...
+              - generic [ref=e1626]:
+                - generic [ref=e1627]:
+                  - text: "3.9"
+                  - img [ref=e1628]
+                - generic [ref=e1629]:
+                  - text: 3,820 Ratings
+                  - generic [ref=e1630]: "&334 Reviews"
+              - generic [ref=e1632]:
+                - generic [ref=e1633]: ₹24,990
+                - generic [ref=e1634]: 18% off
+            - list [ref=e1635]:
+              - listitem [ref=e1636]: MediaTek Kompanio 520 Processor
+              - listitem [ref=e1637]: 8 GB LPDDR4X RAM
+              - listitem [ref=e1638]: Chrome Operating System
+        - generic [ref=e1639]:
+          - generic [ref=e1640]: Most Helpful Review
+          - generic [ref=e1642]:
+            - generic [ref=e1643]:
+              - generic [ref=e1644]:
+                - text: "4"
+                - img [ref=e1645]
+              - paragraph [ref=e1646]: Good quality product
+            - generic [ref=e1649]:
+              - generic [ref=e1650]:
+                - text: Good product
+                - text: Lenovo Chromebook
+                - text: Battery - 9h
+                - text: YouTube Videos - 4k 2160 60 FPS
+                - text: Camera - HD
+                - text: USB port - 1
+                - text: Charging port - C type 45 W
+                - text: SD card - yes
+                - text: Microsoft...
+              - generic [ref=e1651] [cursor=pointer]: Read full review
+            - generic [ref=e1653]:
+              - paragraph [ref=e1654]: Flipkart Customer
+              - img [ref=e1655]
+              - paragraph [ref=e1659]: Certified Buyer
+              - paragraph [ref=e1660]: 8 months ago
+        - generic [ref=e1661]:
+          - generic [ref=e1662]: Recent Review
+          - generic [ref=e1664]:
+            - generic [ref=e1665]:
+              - generic [ref=e1666]:
+                - text: "5"
+                - img [ref=e1667]
+              - paragraph [ref=e1668]: Excellent
+            - generic [ref=e1672]: All are good..value for money..very good product
+            - generic [ref=e1674]:
+              - paragraph [ref=e1675]: AJ. Tingku
+              - img [ref=e1676]
+              - paragraph [ref=e1680]: Certified Buyer
+              - paragraph [ref=e1681]: 10 days ago
+      - generic [ref=e1682]:
+        - generic [ref=e1683]:
+          - generic [ref=e1685]:
+            - img "HP 15 (2024) AMD Ryzen 3 Quad Core 7320U - (8 GB/512 GB SSD/Windows 11 Home) 15-fc0500AU / 15-fc0154AU Thin and Light Laptop"
+          - generic [ref=e1686]:
+            - link "2. HP 15 (2024) AMD Ryzen 3 Qu... 4.2 3,506 Ratings&251 Reviews ₹37,990 15% off" [ref=e1687] [cursor=pointer]:
+              - /url: /hp-15-2024-amd-ryzen-3-quad-core-7320u-8-gb-512-gb-ssd-windows-11-home-15-fc0500au-15-fc0154au-thin-light-laptop/p/itm341b4714ead99?pid=COMH56DFUBTUMXRH&marketplace=FLIPKART&ov_redirect=true
+              - generic [ref=e1689]: 2. HP 15 (2024) AMD Ryzen 3 Qu...
+              - generic [ref=e1690]:
+                - generic [ref=e1691]:
+                  - text: "4.2"
+                  - img [ref=e1692]
+                - generic [ref=e1693]:
+                  - text: 3,506 Ratings
+                  - generic [ref=e1694]: "&251 Reviews"
+              - generic [ref=e1696]:
+                - generic [ref=e1697]: ₹37,990
+                - generic [ref=e1698]: 15% off
+            - list [ref=e1699]:
+              - listitem [ref=e1700]: AMD Ryzen 3 Quad Core Processor
+              - listitem [ref=e1701]: 8 GB DDR4 RAM
+              - listitem [ref=e1702]: Windows 11 Operating System
+        - generic [ref=e1703]:
+          - generic [ref=e1704]: Most Helpful Review
+          - generic [ref=e1706]:
+            - generic [ref=e1707]:
+              - generic [ref=e1708]:
+                - text: "4"
+                - img [ref=e1709]
+              - paragraph [ref=e1710]: Good quality product
+            - generic [ref=e1714]: value for money if you are student or aspirant go for it blindly
+            - generic [ref=e1716]:
+              - paragraph [ref=e1717]: Shaurya Chaudhary
+              - img [ref=e1718]
+              - paragraph [ref=e1722]: Certified Buyer
+              - paragraph [ref=e1723]: Nov, 2024
+        - generic [ref=e1724]:
+          - generic [ref=e1725]: Recent Review
+          - generic [ref=e1727]:
+            - generic [ref=e1728]:
+              - generic [ref=e1729]:
+                - text: "5"
+                - img [ref=e1730]
+              - paragraph [ref=e1731]: Must buy!
+            - generic [ref=e1735]: Good and best usefull item
+            - generic [ref=e1737]:
+              - paragraph [ref=e1738]: Flipkart Customer
+              - img [ref=e1739]
+              - paragraph [ref=e1743]: Certified Buyer
+              - paragraph [ref=e1744]: 1 month ago
+      - generic [ref=e1745]:
+        - generic [ref=e1746]:
+          - generic [ref=e1748]:
+            - img "HP 15 with Backlit Keyboard & Office 2024 AMD Ryzen 7 Octa Core 5825U - (16 GB/512 GB SSD/Windows 11 Home) 15-fc0476AU / 15-fc0533AU Thin and Light Laptop"
+          - generic [ref=e1749]:
+            - link "3. HP 15 with Backlit Keyboard... 4.1 370 Ratings&24 Reviews ₹54,990 8% off" [ref=e1750] [cursor=pointer]:
+              - /url: /hp-15-backlit-keyboard-office-2024-amd-ryzen-7-octa-core-5825u-16-gb-512-gb-ssd-windows-11-home-15-fc0476au-15-fc0533au-thin-light-laptop/p/itm573d0be23b79c?pid=COMHCY2NKZPHHGHT&marketplace=FLIPKART&ov_redirect=true
+              - generic [ref=e1752]: 3. HP 15 with Backlit Keyboard...
+              - generic [ref=e1753]:
+                - generic [ref=e1754]:
+                  - text: "4.1"
+                  - img [ref=e1755]
+                - generic [ref=e1756]:
+                  - text: 370 Ratings
+                  - generic [ref=e1757]: "&24 Reviews"
+              - generic [ref=e1759]:
+                - generic [ref=e1760]: ₹54,990
+                - generic [ref=e1761]: 8% off
+            - list [ref=e1762]:
+              - listitem [ref=e1763]: AMD Ryzen 7 Octa Core Processor
+              - listitem [ref=e1764]: 16 GB DDR4 RAM
+              - listitem [ref=e1765]: Windows 11 Home Operating System
+        - generic [ref=e1766]:
+          - generic [ref=e1767]: Most Helpful Review
+          - generic [ref=e1769]:
+            - generic [ref=e1770]:
+              - generic [ref=e1771]:
+                - text: "4"
+                - img [ref=e1772]
+              - paragraph [ref=e1773]: Good quality product
+            - generic [ref=e1776]:
+              - generic [ref=e1777]:
+                - text: The product is good and delivered on time by flipkart.
+                - text: At first usage, I can feel the laptop is dissipating more heat via keyboards too. I even places my lap...
+              - generic [ref=e1778] [cursor=pointer]: Read full review
+            - generic [ref=e1780]:
+              - paragraph [ref=e1781]: Lokesh Kumar A
+              - img [ref=e1782]
+              - paragraph [ref=e1786]: Certified Buyer
+              - paragraph [ref=e1787]: Jul, 2023
+        - generic [ref=e1788]:
+          - generic [ref=e1789]: Recent Review
+          - generic [ref=e1791]:
+            - generic [ref=e1792]:
+              - generic [ref=e1793]:
+                - text: "4"
+                - img [ref=e1794]
+              - paragraph [ref=e1795]: Good choice
+            - generic [ref=e1799]: Nice product, body is actually slick and colour is giving classy style, optimum for my studies if budget can be increased go for 180 hinge ones
+            - generic [ref=e1801]:
+              - paragraph [ref=e1802]: Sarthak Agnihotri
+              - img [ref=e1803]
+              - paragraph [ref=e1807]: Certified Buyer
+              - paragraph [ref=e1808]: 3 days ago
+      - generic [ref=e1809]:
+        - generic [ref=e1810]:
+          - generic [ref=e1812]:
+            - img "HP 15s Metal Intel Core i3 13th Gen 1315U - (8 GB/512 GB SSD/Windows 11 Home) 15-hr0005TU Thin and Light Laptop"
+          - generic [ref=e1813]:
+            - link "4. HP 15s Metal Intel Core i3 ... 4.2 98 Ratings&2 Reviews ₹43,990 17% off" [ref=e1814] [cursor=pointer]:
+              - /url: /hp-15s-metal-intel-core-i3-13th-gen-1315u-8-gb-512-gb-ssd-windows-11-home-15-hr0005tu-thin-light-laptop/p/itmb433fd9435785?pid=COMHBFRJKS4UDSRU&marketplace=FLIPKART&ov_redirect=true
+              - generic [ref=e1816]: 4. HP 15s Metal Intel Core i3 ...
+              - generic [ref=e1817]:
+                - generic [ref=e1818]:
+                  - text: "4.2"
+                  - img [ref=e1819]
+                - generic [ref=e1820]:
+                  - text: 98 Ratings
+                  - generic [ref=e1821]: "&2 Reviews"
+              - generic [ref=e1823]:
+                - generic [ref=e1824]: ₹43,990
+                - generic [ref=e1825]: 17% off
+            - list [ref=e1826]:
+              - listitem [ref=e1827]: Intel Core i3 Processor (13th Gen)
+              - listitem [ref=e1828]: 8 GB DDR4 RAM
+              - listitem [ref=e1829]: Windows 11 Home Operating System
+        - generic [ref=e1830]:
+          - generic [ref=e1831]: Most Helpful Review
+          - generic [ref=e1833]:
+            - generic [ref=e1834]:
+              - generic [ref=e1835]:
+                - text: "5"
+                - img [ref=e1836]
+              - paragraph [ref=e1837]: Good notebook
+            - generic [ref=e1841]: Good notebook in this price.
+            - generic [ref=e1843]:
+              - paragraph [ref=e1844]: Manish Sinha
+              - img [ref=e1845]
+              - paragraph [ref=e1849]: Certified Buyer
+              - paragraph [ref=e1850]: 6 months ago
+        - generic [ref=e1851]:
+          - generic [ref=e1852]: Recent Review
+          - generic [ref=e1854]:
+            - generic [ref=e1855]:
+              - generic [ref=e1856]:
+                - text: "5"
+                - img [ref=e1857]
+              - paragraph [ref=e1858]: Good notebook
+            - generic [ref=e1862]: Good notebook in this price.
+            - generic [ref=e1864]:
+              - paragraph [ref=e1865]: Manish Sinha
+              - img [ref=e1866]
+              - paragraph [ref=e1870]: Certified Buyer
+              - paragraph [ref=e1871]: 6 months ago
+      - generic [ref=e1872]:
+        - generic [ref=e1873]:
+          - generic [ref=e1875]:
+            - img "Acer Aspire 3 Intel Pentium Quad Core N4500 - (12 GB/512 GB SSD/Windows 11 Home) A325-45 Thin and Light Laptop"
+          - generic [ref=e1876]:
+            - link "5. Acer Aspire 3 Intel Pentium... 3.9 3,838 Ratings&286 Reviews ₹39,990 14% off" [ref=e1877] [cursor=pointer]:
+              - /url: /acer-aspire-3-intel-pentium-quad-core-n4500-12-gb-512-gb-ssd-windows-11-home-a325-45-thin-light-laptop/p/itm9ca67a1a3ea22?pid=COMH59ENQYHDYJGX&marketplace=FLIPKART&ov_redirect=true
+              - generic [ref=e1879]: 5. Acer Aspire 3 Intel Pentium...
+              - generic [ref=e1880]:
+                - generic [ref=e1881]:
+                  - text: "3.9"
+                  - img [ref=e1882]
+                - generic [ref=e1883]:
+                  - text: 3,838 Ratings
+                  - generic [ref=e1884]: "&286 Reviews"
+              - generic [ref=e1886]:
+                - generic [ref=e1887]: ₹39,990
+                - generic [ref=e1888]: 14% off
+            - list [ref=e1889]:
+              - listitem [ref=e1890]: Intel Pentium Quad Core Processor
+              - listitem [ref=e1891]: 12 GB LPDDR4X RAM
+              - listitem [ref=e1892]: Windows 11 Home Operating System
+        - generic [ref=e1893]:
+          - generic [ref=e1894]: Most Helpful Review
+          - generic [ref=e1896]:
+            - generic [ref=e1897]:
+              - generic [ref=e1898]:
+                - text: "4"
+                - img [ref=e1899]
+              - paragraph [ref=e1900]: Good quality product
+            - generic [ref=e1903]:
+              - generic [ref=e1904]: This has a two-core processor, where each core runs at 1.1GHz. Two cores is fine, but 1.1GHz is extremely slow. And you will feel it right away, even when yo...
+              - generic [ref=e1905] [cursor=pointer]: Read full review
+            - generic [ref=e1907]:
+              - paragraph [ref=e1908]: Nachiketa Mishra
+              - img [ref=e1909]
+              - paragraph [ref=e1913]: Certified Buyer
+              - paragraph [ref=e1914]: Sep, 2024
+        - generic [ref=e1915]:
+          - generic [ref=e1916]: Recent Review
+          - generic [ref=e1918]:
+            - generic [ref=e1919]:
+              - generic [ref=e1920]:
+                - text: "1"
+                - img [ref=e1921]
+              - paragraph [ref=e1922]: Waste of money!
+            - generic [ref=e1926]: Very Slow processor laptop
+            - generic [ref=e1928]:
+              - paragraph [ref=e1929]: Vinod Yadav
+              - img [ref=e1930]
+              - paragraph [ref=e1934]: Certified Buyer
+              - paragraph [ref=e1935]: 27 days ago
+  - contentinfo [ref=e1936]:
+    - generic [ref=e1938]:
+      - generic [ref=e1939]:
+        - generic [ref=e1940]:
+          - generic [ref=e1941]: ABOUT
+          - link "Contact Us" [ref=e1942] [cursor=pointer]:
+            - /url: /helpcentre?otracker=footer_navlinks
+          - link "About Us" [ref=e1943] [cursor=pointer]:
+            - /url: https://corporate.flipkart.net/corporate-home
+          - link "Careers" [ref=e1944] [cursor=pointer]:
+            - /url: https://www.flipkartcareers.com/?otracker=footer_navlinks
+          - link "Flipkart Stories" [ref=e1945] [cursor=pointer]:
+            - /url: http://stories.flipkart.com/?otracker=footer_navlinks
+          - link "Press" [ref=e1946] [cursor=pointer]:
+            - /url: http://stories.flipkart.com/category/top-stories/news/
+          - link "Corporate Information" [ref=e1947] [cursor=pointer]:
+            - /url: /corporate-information
+        - generic [ref=e1948]:
+          - generic [ref=e1949]: GROUP COMPANIES
+          - link "Myntra" [ref=e1950] [cursor=pointer]:
+            - /url: https://www.myntra.com/
+          - link "Cleartrip" [ref=e1951] [cursor=pointer]:
+            - /url: https://www.cleartrip.com/
+          - link "Shopsy" [ref=e1952] [cursor=pointer]:
+            - /url: https://www.shopsy.in/
+        - generic [ref=e1953]:
+          - generic [ref=e1954]: HELP
+          - link "Payments" [ref=e1955] [cursor=pointer]:
+            - /url: /pages/payments
+          - link "Shipping" [ref=e1956] [cursor=pointer]:
+            - /url: /pages/shipping
+          - link "Cancellation & Returns" [ref=e1957] [cursor=pointer]:
+            - /url: /helpcentre?catalog=55c9c6edb000002e002c1701&view=CATALOG
+          - link "FAQ" [ref=e1958] [cursor=pointer]:
+            - /url: /helpcentre?catalog=55c9c8e2b0000023002c1702&view=CATALOG
+        - generic [ref=e1959]:
+          - generic [ref=e1960]: CONSUMER POLICY
+          - link "Cancellation & Returns" [ref=e1961] [cursor=pointer]:
+            - /url: /pages/returnpolicy?otracker=footer_navlinks
+          - link "Terms Of Use" [ref=e1962] [cursor=pointer]:
+            - /url: /pages/terms?otracker=footer_navlinks
+          - link "Security" [ref=e1963] [cursor=pointer]:
+            - /url: /pages/paymentsecurity?otracker=footer_navlinks
+          - link "Privacy" [ref=e1964] [cursor=pointer]:
+            - /url: /pages/privacypolicy?otracker=footer_navlinks
+          - link "Sitemap" [ref=e1965] [cursor=pointer]:
+            - /url: /sitemap?otracker=footer_navlinks
+          - link "Grievance Redressal" [ref=e1966] [cursor=pointer]:
+            - /url: /pages/grievance-redressal-mechanism?otracker=footer_navlinks
+          - link "EPR Compliance" [ref=e1967] [cursor=pointer]:
+            - /url: /pages/ewaste-compliance-tnc?otracker=footer_navlinks
+          - link "FSSAI Food Safety Connect App" [ref=e1968] [cursor=pointer]:
+            - /url: https://fssai.gov.in/cms/food-safety-connect.php
+        - generic [ref=e1970]:
+          - generic [ref=e1971]: "Mail Us:"
+          - generic [ref=e1974]:
+            - paragraph [ref=e1975]: Flipkart Internet Private Limited,
+            - paragraph [ref=e1976]: Buildings Alyssa, Begonia &
+            - paragraph [ref=e1977]: Clove Embassy Tech Village,
+            - paragraph [ref=e1978]: Outer Ring Road, Devarabeesanahalli Village,
+            - paragraph [ref=e1979]: Bengaluru, 560103,
+            - paragraph [ref=e1980]: Karnataka, India
+          - generic [ref=e1981]: Social
+          - generic [ref=e1982]:
+            - link [ref=e1984] [cursor=pointer]:
+              - /url: https://www.facebook.com/flipkart
+              - img [ref=e1985]
+            - link [ref=e1987] [cursor=pointer]:
+              - /url: https://www.twitter.com/flipkart
+              - img [ref=e1988]
+            - link [ref=e1990] [cursor=pointer]:
+              - /url: https://www.youtube.com/flipkart
+              - img [ref=e1991]
+            - link [ref=e1993] [cursor=pointer]:
+              - /url: https://www.instagram.com/flipkart
+              - img [ref=e1994]
+        - generic [ref=e1996]:
+          - generic [ref=e1997]: "Registered Office Address:"
+          - generic [ref=e2000]:
+            - paragraph [ref=e2001]: Flipkart Internet Private Limited,
+            - paragraph [ref=e2002]: Buildings Alyssa, Begonia &
+            - paragraph [ref=e2003]: Clove Embassy Tech Village,
+            - paragraph [ref=e2004]: Outer Ring Road, Devarabeesanahalli Village,
+            - paragraph [ref=e2005]: Bengaluru, 560103,
+            - paragraph [ref=e2006]: Karnataka, India
+            - paragraph [ref=e2007]: "CIN : U51109KA2012PTC066107"
+            - paragraph [ref=e2008]:
+              - text: "Telephone:"
+              - link "044-45614700" [ref=e2009] [cursor=pointer]:
+                - /url: tel:044-45614700
+              - text: /
+              - link "044-67415800" [ref=e2010] [cursor=pointer]:
+                - /url: tel:044-67415800
+      - generic [ref=e2012]:
+        - generic [ref=e2013]:
+          - img [ref=e2014]
+          - link "Become a Seller" [ref=e2015] [cursor=pointer]:
+            - /url: https://seller.flipkart.com/?utm_source=fkwebsite&utm_medium=websitedirect
+        - generic [ref=e2016]:
+          - img [ref=e2017]
+          - link "Advertise" [ref=e2018] [cursor=pointer]:
+            - /url: https://brands.flipkart.com
+        - generic [ref=e2019]:
+          - img [ref=e2020]
+          - link "Gift Cards" [ref=e2021] [cursor=pointer]:
+            - /url: /the-gift-card-store?otracker=footer_navlinks
+        - generic [ref=e2022]:
+          - img [ref=e2023]
+          - link "Help Center" [ref=e2024] [cursor=pointer]:
+            - /url: /helpcentre?otracker=footer_navlinks
+        - generic [ref=e2025]: © 2007-2026 Flipkart.com
+        - img [ref=e2026]
+```
